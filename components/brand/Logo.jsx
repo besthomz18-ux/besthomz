@@ -15,8 +15,9 @@ export function Logo({ className, showTagline = false, variant = "default" }) {
       <Image
         src={site.logo}
         alt={site.name}
-        width={220}
-        height={64}
+        width={1280}
+        height={147}
+        unoptimized
         priority
         className={cn(
           "h-auto w-auto max-w-full object-contain object-left",
