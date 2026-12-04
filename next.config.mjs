@@ -12,6 +12,7 @@ const nextConfig = {
     root: projectRoot,
   },
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

@@ -11,22 +11,22 @@ export function MobileHeader({ scrolled, onMenuOpen, menuOpen = false, user = nu
   return (
     <div
       className={cn(
-        "flex h-14 items-center justify-between gap-2 px-4 lg:hidden",
+        "flex h-14 items-center justify-between gap-1 px-4 sm:gap-2 lg:hidden",
         scrolled && "shadow-sm",
       )}
     >
-      <Logo className="min-w-0 max-w-[7.5rem] sm:max-w-[9.5rem]" />
-      <div className="flex items-center gap-0.5">
+      <Logo className="min-w-0 max-w-[5rem] min-[360px]:max-w-[7.5rem] sm:max-w-[9.5rem]" />
+      <div className="flex shrink-0 items-center gap-0 sm:gap-0.5">
         <Link
           href="/search"
-          className="rounded-full p-2.5 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring"
+          className="shrink-0 rounded-full p-2 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring sm:p-2.5"
           aria-label="Search"
         >
           <Search className="h-5 w-5" strokeWidth={1.75} />
         </Link>
         <Link
           href="/wishlist"
-          className="relative rounded-full p-2.5 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring"
+          className="relative shrink-0 rounded-full p-2 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring sm:p-2.5"
           aria-label="Wishlist"
         >
           <Heart className="h-5 w-5" strokeWidth={1.75} />
@@ -38,7 +38,7 @@ export function MobileHeader({ scrolled, onMenuOpen, menuOpen = false, user = nu
         </Link>
         <Link
           href="/cart"
-          className="relative rounded-full p-2.5 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring"
+          className="relative shrink-0 rounded-full p-2 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring sm:p-2.5"
           aria-label="Cart"
         >
           <ShoppingBag className="h-5 w-5" strokeWidth={1.75} />
@@ -50,7 +50,7 @@ export function MobileHeader({ scrolled, onMenuOpen, menuOpen = false, user = nu
         </Link>
         <Link
           href={user ? "/account" : "/login"}
-          className="rounded-full p-2.5 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring"
+          className="shrink-0 rounded-full p-2 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring sm:p-2.5"
           aria-label={user ? `My account, ${user.name}` : "Customer sign in"}
         >
           <UserRound className="h-5 w-5" strokeWidth={1.75} />
@@ -58,7 +58,7 @@ export function MobileHeader({ scrolled, onMenuOpen, menuOpen = false, user = nu
         <button
           type="button"
           onClick={onMenuOpen}
-          className="rounded-full p-2.5 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring"
+          className="shrink-0 rounded-full p-2.5 text-bh-charcoal hover:bg-bh-sage/60 bh-focus-ring sm:p-2.5"
           aria-label="Open menu"
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"

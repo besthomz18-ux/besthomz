@@ -9,7 +9,7 @@ export function Logo({ className, showTagline = false, variant = "default" }) {
   return (
     <Link
       href="/"
-      className={cn("inline-flex max-w-[min(100%,14rem)] shrink-0 items-center bh-focus-ring rounded-md sm:max-w-none", className)}
+      className={cn("inline-flex shrink-0 items-center bh-focus-ring rounded-md", className)}
       aria-label={`${site.name} home`}
     >
       <Image
@@ -24,7 +24,6 @@ export function Logo({ className, showTagline = false, variant = "default" }) {
           showTagline ? "max-h-11 sm:max-h-12 md:max-h-[3.25rem]" : "max-h-9 sm:max-h-10",
           isLight && "brightness-[1.05] contrast-[1.02]",
         )}
-        sizes={showTagline ? "(max-width: 768px) 180px, 220px" : "(max-width: 768px) 140px, 180px"}
       />
     </Link>
   );

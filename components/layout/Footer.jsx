@@ -34,7 +34,7 @@ export function Footer() {
       <PageContainer className="py-12 md:py-14 lg:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 xl:gap-10">
           <div className="lg:col-span-3">
-            <Logo showTagline />
+            <Logo className="max-w-[12rem] sm:max-w-[14rem]" showTagline />
             <p className="mt-4 max-w-xs bh-type-body text-bh-muted">{site.description}</p>
             <div className="mt-5 flex gap-2">
               {[

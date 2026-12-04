@@ -29,7 +29,7 @@ function DesktopHeader({ navMenus, user }) {
 
   return (
     <PageContainer className="hidden h-[4.75rem] items-center gap-3 lg:flex lg:gap-4 xl:gap-6">
-      <Logo className="shrink-0" showTagline />
+      <Logo className="max-w-[12rem] shrink-0" showTagline />
 
       <nav aria-label="Main" className="hidden min-w-0 flex-1 justify-center xl:flex">
         <ul className="flex flex-nowrap items-center justify-center gap-x-3 2xl:gap-x-5">

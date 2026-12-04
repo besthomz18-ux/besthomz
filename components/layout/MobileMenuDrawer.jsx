@@ -113,7 +113,7 @@ export function MobileMenuDrawer({ open, onClose, navMenus = {}, user = null }) 
         )}
       >
         <div className="flex items-center justify-between border-b border-black/10 px-4 py-3">
-          <Logo />
+          <Logo className="max-w-[12rem]" />
           <button
             type="button"
             onClick={onClose}

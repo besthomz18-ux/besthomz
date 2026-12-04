@@ -20,7 +20,7 @@ export function AuthShell({ title, subtitle, children, audience = "customer" }) 
             <div className="pointer-events-none absolute -bottom-36 -left-20 h-80 w-80 rounded-full bg-white/[0.04]" aria-hidden />
             <div className="relative z-10 flex items-center gap-3">
               <span className="rounded-2xl bg-white px-3 py-2 shadow-lg shadow-black/10">
-                <Logo />
+                <Logo className="max-w-[12rem]" />
               </span>
               <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[11px] font-medium tracking-wide text-white/85">
                 {isAdmin ? "STAFF WORKSPACE" : "CUSTOMER SPACE"}
@@ -62,7 +62,7 @@ export function AuthShell({ title, subtitle, children, audience = "customer" }) 
 
           <main className="flex items-center justify-center px-5 py-9 sm:px-10 sm:py-12 lg:px-12 xl:px-16">
             <div className="w-full max-w-md">
-              <Logo className="mb-8 lg:hidden" />
+              <Logo className="mb-8 max-w-[12rem] lg:hidden" />
               <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-bh-green/70">
                 {isAdmin ? "BestHomz admin workspace" : "BestHomz customer account"}
               </p>
