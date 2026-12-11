@@ -48,6 +48,13 @@ for (const p of products) {
   }
 
   const thumbnailPath = p.thumbnail_url?.replace(/^\//, "");
+  const expectedThumbnailUrl = `/thumbnail/${p.categories.slug}/${p.slug}/image.webp`;
+  if (p.thumbnail_url !== expectedThumbnailUrl) {
+    issues.push({
+      slug: p.slug,
+      problem: `thumbnail URL is ${p.thumbnail_url || "missing"}, expected ${expectedThumbnailUrl}`,
+    });
+  }
   const thumbnailFile = thumbnailPath
     ? path.join(PUBLIC, decodeURIComponent(thumbnailPath).split("/").join(path.sep))
     : null;

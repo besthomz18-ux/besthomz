@@ -5,11 +5,11 @@ import sharp from "sharp";
 const ROOT = process.cwd();
 const PUBLIC_DIR = path.join(ROOT, "public");
 const DATA_FILE = path.join(ROOT, "data", "products-import.json");
-const THUMBNAIL_DIR = path.join(PUBLIC_DIR, "BestHomz", "product-thumbnails");
+const THUMBNAIL_DIR = path.join(PUBLIC_DIR, "thumbnail");
 const MANIFEST_FILE = path.join(ROOT, "data", "product-card-thumbnails.json");
 const WIDTH = 720;
 const HEIGHT = 480;
-const OUTPUT_PREFIX = "/BestHomz/product-thumbnails";
+const OUTPUT_PREFIX = "/thumbnail";
 const WORKER_COUNT = 4;
 
 const args = process.argv.slice(2);
@@ -29,6 +29,9 @@ for (const product of products) {
   if (!/^[a-z0-9-]+$/.test(product.slug || "")) {
     throw new Error(`Product has an invalid thumbnail slug: ${product.slug}`);
   }
+  if (!/^[a-z0-9-]+$/.test(product.category_slug || "")) {
+    throw new Error(`Product has an invalid thumbnail category: ${product.category_slug}`);
+  }
   slugCounts.set(product.slug, (slugCounts.get(product.slug) || 0) + 1);
 }
 const duplicateSlug = [...slugCounts].find(([, count]) => count > 1);
@@ -44,8 +47,6 @@ if (requestedSlug) {
     if (error.code !== "ENOENT") throw error;
   }
 }
-
-await fs.mkdir(THUMBNAIL_DIR, { recursive: true });
 
 let nextIndex = 0;
 let totalBytes = 0;
@@ -95,7 +96,13 @@ async function generateThumbnail(product) {
     .png()
     .toBuffer();
 
-  const outputPath = path.join(THUMBNAIL_DIR, `${product.slug}.webp`);
+  const outputPath = path.join(
+    THUMBNAIL_DIR,
+    product.category_slug,
+    product.slug,
+    "image.webp",
+  );
+  await fs.mkdir(path.dirname(outputPath), { recursive: true });
   await sharp(background)
     .composite([{ input: foregroundCanvas }])
     .webp({ quality: 84, effort: 5 })
@@ -106,7 +113,7 @@ async function generateThumbnail(product) {
     throw new Error(`Generated thumbnail has an unexpected size for ${product.slug}.`);
   }
 
-  manifest[product.slug] = `${OUTPUT_PREFIX}/${product.slug}.webp`;
+  manifest[product.slug] = `${OUTPUT_PREFIX}/${product.category_slug}/${product.slug}/image.webp`;
   totalBytes += (await fs.stat(outputPath)).size;
 }
 
