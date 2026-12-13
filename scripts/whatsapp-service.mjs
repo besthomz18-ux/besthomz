@@ -487,7 +487,7 @@ async function restoreSessions() {
   }
 }
 
-httpServer.listen(port, () => {
+httpServer.listen(port, "0.0.0.0", () => {
   console.log(`[whatsapp] service listening on port ${port}`);
   restoreSessions().catch((error) => console.error("[whatsapp] restore failed", error));
 });
