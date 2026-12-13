@@ -286,8 +286,18 @@ app.get("/status", requireServiceToken, (req, res) => res.json(Object.fromEntrie
 app.post("/connect", requireServiceToken, async (req, res) => {
   try {
     const account = await getAccount(req.body.accountId);
-    await createClientForAccount(account);
-    res.json({ ok: true, status: status.get(account.id) || { status: "connecting" } });
+    // Start Chromium/WhatsApp initialization in the persistent bridge process.
+    // Do not await client.initialize(): QR generation and browser startup can take
+    // longer than a Vercel serverless request is allowed to remain open.
+    createClientForAccount(account).catch(async (error) => {
+      status.set(account.id, { status: "authentication_failed", qr: null, phoneNumber: account.phone_number });
+      await supabase.from("whatsapp_accounts")
+        .update({ status: "authentication_failed", is_active: false })
+        .eq("id", account.id);
+      await log(account.id, "connection_start_failed", "error", { message: error.message });
+      io.emit("whatsapp-status", { accountId: account.id, ...status.get(account.id) });
+    });
+    res.status(202).json({ ok: true, status: status.get(account.id) || { status: "connecting" } });
   } catch (error) {
     res.status(500).json({ error: error.message });
   }
