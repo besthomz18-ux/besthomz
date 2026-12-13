@@ -8,7 +8,7 @@ import WebSocket from "ws";
 
 const { Client, LocalAuth } = pkg;
 
-const port = Number(process.env.WHATSAPP_SERVICE_PORT || 3200);
+const port = Number(process.env.PORT || process.env.WHATSAPP_SERVICE_PORT || 3200);
 const serviceToken = process.env.WHATSAPP_SERVICE_TOKEN;
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -209,7 +209,13 @@ async function createClientForAccount(account) {
     }),
     puppeteer: {
       headless: true,
-      args: ["--no-sandbox", "--disable-setuid-sandbox"],
+      executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
+      args: [
+        "--no-sandbox",
+        "--disable-setuid-sandbox",
+        "--disable-dev-shm-usage",
+        "--disable-gpu",
+      ],
     },
   });
   status.set(account.id, { status: "connecting", qr: null, phoneNumber: account.phone_number });
