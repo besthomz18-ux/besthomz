@@ -4,6 +4,7 @@ import { createServer } from "node:http";
 import QRCode from "qrcode";
 import pkg from "whatsapp-web.js";
 import { createClient } from "@supabase/supabase-js";
+import WebSocket from "ws";
 
 const { Client, LocalAuth } = pkg;
 
@@ -21,6 +22,7 @@ if (!serviceToken) {
 
 const supabase = createClient(supabaseUrl, supabaseKey, {
   auth: { persistSession: false, autoRefreshToken: false },
+  realtime: { transport: WebSocket },
 });
 
 const app = express();
