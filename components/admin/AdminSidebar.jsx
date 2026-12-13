@@ -21,6 +21,9 @@ import {
   Settings,
   Menu,
   X,
+  MessageCircle,
+  Megaphone,
+  ContactRound,
 } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/cn";
@@ -42,6 +45,13 @@ const NAV = [
   { href: "/admin/faqs", label: "FAQs", icon: HelpCircle },
   { href: "/admin/contact-messages", label: "Contact", icon: Mail },
   { href: "/admin/settings", label: "Settings", icon: Settings },
+  { href: "/admin/whatsapp/dashboard", label: "WhatsApp Dashboard", icon: MessageCircle },
+  { href: "/admin/whatsapp", label: "Connect WhatsApp", icon: ContactRound },
+  { href: "/admin/whatsapp/enquiries", label: "WhatsApp Enquiries", icon: Mail },
+  { href: "/admin/whatsapp/conversations", label: "WhatsApp Conversations", icon: MessageCircle },
+  { href: "/admin/whatsapp/followups", label: "WhatsApp Follow-ups", icon: LayoutDashboard },
+  { href: "/admin/whatsapp/campaigns", label: "WhatsApp Campaigns", icon: Megaphone },
+  { href: "/admin/whatsapp/settings", label: "WhatsApp Settings", icon: Settings },
 ];
 
 function NavLinks({ onNavigate }) {

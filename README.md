@@ -64,6 +64,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
+## WhatsApp CRM module
+
+1. Apply `supabase/migrations/002_whatsapp_crm.sql` in the Supabase SQL editor or through the Supabase CLI.
+2. Copy `.env.example` to `.env.local`, set `SUPABASE_SERVICE_ROLE_KEY`, and set a strong `WHATSAPP_SERVICE_TOKEN`.
+3. Install Chromium dependencies required by `whatsapp-web.js` on the host that runs the bridge.
+4. Start the Next.js application with `npm run dev`.
+5. Start the separate WhatsApp bridge with `npm run whatsapp:service`.
+6. Open `/admin/whatsapp`, connect the account, and scan the QR code in WhatsApp Linked Devices.
+
+The browser session is persisted in `WHATSAPP_SESSION_DIR` and is restored when the bridge restarts. Keep this directory on persistent storage; never commit it to Git. The Next.js application and WhatsApp bridge must share the same Supabase project. The bridge process must run outside serverless functions.
+
+For production, run the bridge as a separate long-running VM/container service and expose it only on a private network. Set `WHATSAPP_SERVICE_URL` to that private address and set the same `WHATSAPP_SERVICE_TOKEN` on Next.js and the bridge. Use HTTPS, persistent volumes for sessions, process supervision, and restricted firewall rules. Restarting a VM must preserve the session directory. Supabase remains the durable source for enquiries, follow-ups, campaigns, and settings.
+
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
