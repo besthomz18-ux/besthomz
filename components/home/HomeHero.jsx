@@ -2,12 +2,12 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { ArrowRight, FileText, ShieldCheck, SlidersHorizontal, Award, Building2 } from "lucide-react";
+import { ArrowRight, FileText, ShieldCheck } from "lucide-react";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
-const HERO_IMAGE = "/images/new-year-office-hero.svg";
+const HERO_IMAGE = "/Products/OFFICE%20CHAIR/OC-1021-7900/01_front.webp";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
@@ -38,26 +38,6 @@ function HeroActions({ mobile = false }) {
   );
 }
 
-function HeroBenefits({ mobile = false }) {
-  const benefits = [
-    { label: "Ergonomic Comfort", Icon: ShieldCheck },
-    { label: "Adjustable Support", Icon: SlidersHorizontal },
-    { label: "Premium Quality", Icon: Award },
-    { label: "Corporate & Bulk Orders", Icon: Building2 },
-  ];
-  return (
-    <div className={mobile
-      ? "mt-4 grid grid-cols-4 divide-x divide-bh-green/15 border-t border-bh-green/15 pt-3 text-center"
-      : "mt-5 grid max-w-xl grid-cols-4 divide-x divide-bh-green/15 border-t border-bh-green/15 pt-3"}>
-      {benefits.map(({ label, Icon }) => (
-        <span key={label} className="flex flex-col items-center gap-1 px-1 text-[9px] font-semibold leading-tight text-bh-charcoal sm:text-[10px]">
-          <Icon className="h-4 w-4 text-bh-green" strokeWidth={1.7} aria-hidden />
-          <span>{label}</span>
-        </span>
-      ))}
-    </div>
-  );
-}
 
 function HomeHeroMobile() {
   return (
@@ -96,7 +76,6 @@ function HomeHeroMobile() {
           </div>
           <p className="mt-1.5 text-[10px] font-medium text-bh-muted">Offer price on selected office chair. Confirm stock and terms.</p>
           <HeroActions mobile />
-          <HeroBenefits mobile />
         </div>
       </PageContainer>
     </section>
@@ -155,7 +134,6 @@ function HomeHeroDesktop() {
           </div>
           <p className="mt-2 text-[11px] font-medium text-bh-muted">Offer price on selected office chair. Confirm stock and terms.</p>
           <HeroActions />
-          <HeroBenefits />
         </div>
       </PageContainer>
     </section>
