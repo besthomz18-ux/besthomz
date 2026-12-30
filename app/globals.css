@@ -715,3 +715,80 @@
     display: none !important;
   }
 }
+
+
+/* New Year office-chair campaign motion */
+.bh-new-year-hero::before,
+.bh-new-year-hero::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: 9999px;
+}
+.bh-new-year-hero::before {
+  width: 18rem;
+  height: 18rem;
+  top: 8%;
+  right: 8%;
+  background: radial-gradient(circle, rgba(225, 180, 87, .22), transparent 70%);
+  animation: bh-hero-orbit 7s ease-in-out infinite alternate;
+}
+.bh-new-year-hero::after {
+  width: 9px;
+  height: 9px;
+  top: 18%;
+  right: 22%;
+  background: #d7aa4e;
+  box-shadow: 0 0 18px 5px rgba(215, 170, 78, .38);
+  animation: bh-hero-twinkle 2.2s ease-in-out infinite;
+}
+.bh-chair-float {
+  transform-origin: 50% 65%;
+  animation: bh-chair-float 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+.bh-offer-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  animation: bh-offer-glow 2.8s ease-in-out infinite;
+}
+.bh-offer-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -45%;
+  left: -65%;
+  width: 38%;
+  height: 190%;
+  transform: rotate(22deg);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.8), transparent);
+  animation: bh-offer-shine 4.8s ease-in-out infinite;
+}
+@keyframes bh-chair-float {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(0, -9px, 0) scale(1.012); }
+}
+@keyframes bh-hero-orbit {
+  from { transform: translate3d(0, -8px, 0) scale(.88); opacity: .55; }
+  to { transform: translate3d(-22px, 14px, 0) scale(1.12); opacity: 1; }
+}
+@keyframes bh-hero-twinkle {
+  0%, 100% { opacity: .35; transform: scale(.65); }
+  50% { opacity: 1; transform: scale(1.5); }
+}
+@keyframes bh-offer-shine {
+  0%, 62% { left: -65%; opacity: 0; }
+  70% { opacity: .8; }
+  88%, 100% { left: 135%; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bh-chair-float,
+  .bh-offer-card,
+  .bh-offer-card::after,
+  .bh-new-year-hero::before,
+  .bh-new-year-hero::after {
+    animation: none !important;
+  }
+}
