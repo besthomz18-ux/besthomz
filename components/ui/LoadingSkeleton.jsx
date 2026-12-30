@@ -26,14 +26,19 @@ export function ProductSkeleton() {
 
 export function PageSkeleton() {
   return (
-    <div className="space-y-8 py-8" aria-busy="true" aria-label="Loading page">
-      <Bone className="h-8 w-48" />
-      <Bone className="h-64 w-full rounded-2xl" />
-      <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-        {Array.from({ length: 4 }).map((_, i) => (
-          <CardSkeleton key={i} />
-        ))}
+    <div className="bh-new-year-loader" role="status" aria-live="polite" aria-label="Preparing your New Year offer">
+      <div className="bh-loader-orbit" aria-hidden="true">
+        <span className="bh-loader-orbit-glint" />
+        <span className="bh-loader-star bh-loader-star-one">✦</span>
+        <span className="bh-loader-star bh-loader-star-two">✧</span>
+        <span className="bh-loader-chair" aria-hidden="true">♜</span>
       </div>
+      <p className="bh-loader-kicker">BEST HOMZ · NEW YEAR COLLECTION</p>
+      <p className="bh-loader-title">Preparing Your</p>
+      <p className="bh-loader-offer">New Year Offer</p>
+      <div className="bh-loader-progress" aria-hidden="true"><span /></div>
+      <p className="bh-loader-caption">A better workspace is just a moment away</p>
+      <span className="sr-only">Loading page content</span>
     </div>
   );
 }
