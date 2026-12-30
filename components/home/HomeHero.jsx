@@ -6,7 +6,7 @@ import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
-const HERO_IMAGE = "/BestHomz/Homepage/hero/office-chair-new-year.svg";
+const HERO_IMAGE = "/Products/OFFICE%20CHAIR/OC-1021-7900/01_front.webp";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
@@ -56,7 +56,7 @@ function HomeHeroMobile() {
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
         fill
         priority
-        className="object-cover object-[62%_center]"
+        className="object-contain object-center px-4 py-5"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
@@ -87,16 +87,18 @@ function HomeHeroMobile() {
 function HomeHeroDesktop() {
   return (
     <section className="relative min-h-[36rem] overflow-hidden bg-bh-cream">
-      <Image
-        src={HERO_IMAGE}
-        alt="Premium ergonomic office chair in a refined modern workspace for the Best Homz New Year promotion"
-        fill
-        priority
-        className="object-cover object-center"
-        sizes="100vw"
-      />
-      <div className="absolute inset-0 bg-gradient-to-r from-bh-warm-white via-bh-warm-white/90 to-transparent" aria-hidden />
-      <div className="pointer-events-none absolute inset-y-0 left-[44%] w-[16%] bg-gradient-to-r from-bh-warm-white/60 to-transparent" aria-hidden />
+      <div className="absolute inset-y-0 right-0 w-full bg-gradient-to-br from-[#f5f0e7] via-[#eee7da] to-[#d9d0c1] lg:w-[58%]">
+        <Image
+          src={HERO_IMAGE}
+          alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
+          fill
+          priority
+          className="object-contain object-center px-4 py-5 lg:px-8 lg:py-8"
+          sizes="(max-width: 1024px) 100vw, 58vw"
+        />
+      </div>
+      <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[62%] bg-gradient-to-r from-bh-warm-white via-bh-warm-white/95 to-bh-warm-white/0 lg:block" aria-hidden />
+      <div className="pointer-events-none absolute inset-y-0 right-[48%] hidden w-[12%] bg-gradient-to-r from-bh-warm-white/95 to-transparent lg:block" aria-hidden />
       <PageContainer className="relative flex min-h-[36rem] flex-col justify-center py-14">
         <div className="max-w-xl">
           <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
