@@ -1,13 +1,13 @@
 [
   {
-    "name": "BestHomz Padded Executive Office Chair - Black",
+    "name": "Ergonomic Office Chair",
     "slug": "office-chair-bh-oc-001",
     "sku": "BH-OC-001",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 7900,
-    "short_description": "A padded executive office chair with a clean black finish for a comfortable, professional workspace.",
-    "description": "BestHomz Padded Executive Office Chair in Black. Model BH-OC-001. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "A practical ergonomic office chair for everyday workspace comfort.",
+    "description": "Ergonomic Office Chair. Model BH-OC-001. Request a quote to confirm current availability, finish and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -17,7 +17,7 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Black padded upholstery | Executive chair design",
+    "material_summary": "Office chair",
     "images": [
       {
         "image_url": "/BestHomz/products/office-chair/office-chair-design-1-g1.webp",
@@ -36,7 +36,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Padded Executive Office Chair"
+        "specification_value": "Ergonomic Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -45,14 +45,14 @@
     ]
   },
   {
-    "name": "BestHomz Button-Tufted Executive Office Chair - Black",
+    "name": "Executive Mesh Office Chair",
     "slug": "office-chair-bh-oc-002",
     "sku": "BH-OC-002",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 7900,
-    "short_description": "A button-tufted black executive chair designed to bring a classic look to office interiors.",
-    "description": "BestHomz Button-Tufted Executive Office Chair in Black. Model BH-OC-002. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "An executive mesh office chair designed for office and home workspaces.",
+    "description": "Executive Mesh Office Chair. Model BH-OC-002. Request a quote to confirm current availability, finish and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -62,7 +62,7 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Black button-tufted upholstery | Executive chair design",
+    "material_summary": "Office chair",
     "images": [
       {
         "image_url": "/BestHomz/products/office-chair/office-chair-design-2-g1.webp",
@@ -81,7 +81,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Button-Tufted Executive Office Chair"
+        "specification_value": "Executive Mesh Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -90,14 +90,14 @@
     ]
   },
   {
-    "name": "BestHomz Wine Red Executive Office Chair",
+    "name": "Adjustable Task Chair",
     "slug": "office-chair-bh-oc-003",
     "sku": "BH-OC-003",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 8400,
-    "short_description": "A wine-red executive office chair that adds a rich accent to a professional workspace.",
-    "description": "BestHomz Wine Red Executive Office Chair. Model BH-OC-003. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "An adjustable task chair for comfortable everyday desk work.",
+    "description": "Adjustable Task Chair. Model BH-OC-003. Request a quote to confirm current availability, finish and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -107,7 +107,7 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Wine red upholstery | Executive chair design",
+    "material_summary": "Office chair",
     "images": [
       {
         "image_url": "/BestHomz/products/office-chair/office-chair-design-3-g1.webp",
@@ -126,7 +126,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Executive Office Chair"
+        "specification_value": "Adjustable Task Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -135,14 +135,14 @@
     ]
   },
   {
-    "name": "BestHomz Cognac Brown Executive Office Chair",
+    "name": "High-Back Office Chair",
     "slug": "office-chair-bh-oc-004",
     "sku": "BH-OC-004",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 8400,
-    "short_description": "A cognac-brown executive chair with a warm finish for a refined office setting.",
-    "description": "BestHomz Cognac Brown Executive Office Chair. Model BH-OC-004. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "A high-back office chair for supportive seating in a professional workspace.",
+    "description": "High-Back Office Chair. Model BH-OC-004. Request a quote to confirm current availability, finish and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -152,7 +152,7 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Cognac brown upholstery | Executive chair design",
+    "material_summary": "Office chair",
     "images": [
       {
         "image_url": "/BestHomz/products/office-chair/office-chair-design-4-g1.webp",
@@ -171,7 +171,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Executive Office Chair"
+        "specification_value": "High-Back Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -180,14 +180,14 @@
     ]
   },
   {
-    "name": "BestHomz Contrast-Stitched Executive Office Chair - Black",
+    "name": "Modern Swivel Office Chair",
     "slug": "office-chair-bh-oc-005",
     "sku": "BH-OC-005",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 7900,
-    "short_description": "A black executive chair with contrast stitching for a distinctive, tailored appearance.",
-    "description": "BestHomz Contrast-Stitched Executive Office Chair in Black. Model BH-OC-005. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "A modern swivel office chair for flexible everyday office use.",
+    "description": "Modern Swivel Office Chair. Model BH-OC-005. Request a quote to confirm current availability, finish and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -197,7 +197,7 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Black upholstery | Contrast stitching",
+    "material_summary": "Office chair",
     "images": [
       {
         "image_url": "/BestHomz/products/office-chair/office-chair-design-5-g1.webp",
@@ -216,7 +216,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Contrast-Stitched Executive Office Chair"
+        "specification_value": "Modern Swivel Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -225,14 +225,14 @@
     ]
   },
   {
-    "name": "BestHomz Burgundy Button-Tufted Executive Office Chair",
+    "name": "Comfort Plus Office Chair",
     "slug": "office-chair-bh-oc-006",
     "sku": "BH-OC-006",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 8400,
-    "short_description": "A burgundy button-tufted executive chair for a bold and classic office look.",
-    "description": "BestHomz Burgundy Button-Tufted Executive Office Chair. Model BH-OC-006. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "A comfort-focused office chair for everyday seating.",
+    "description": "Comfort Plus Office Chair. Model BH-OC-006. Request a quote to confirm current availability, finish and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -242,7 +242,7 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Burgundy button-tufted upholstery | Executive chair design",
+    "material_summary": "Office chair",
     "images": [
       {
         "image_url": "/BestHomz/products/office-chair/office-chair-design-6-g1.webp",
@@ -261,52 +261,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Button-Tufted Executive Office Chair"
-      },
-      {
-        "specification_name": "Listed Price",
-        "specification_value": "₹8,400"
-      }
-    ]
-  },
-  {
-    "name": "BestHomz Two-Tone Executive Office Chair - Black & Grey",
-    "slug": "office-chair-bh-oc-007",
-    "sku": "BH-OC-007",
-    "category": "Office Chair",
-    "category_slug": "office-chairs",
-    "price": 8400,
-    "short_description": "A two-tone black and grey executive chair for a modern workspace.",
-    "description": "BestHomz Two-Tone Executive Office Chair in Black & Grey. Model BH-OC-007. Request a quote to confirm current availability, finish and delivery details.",
-    "status": "active",
-    "is_featured": true,
-    "is_new": true,
-    "is_bestseller": false,
-    "is_customizable": false,
-    "is_quote_enabled": true,
-    "price_uncertain": false,
-    "currency": "INR",
-    "price_type": "Listed price",
-    "material_summary": "Black and grey two-tone finish | Executive chair design",
-    "images": [
-      {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-6-g1.webp",
-        "is_primary": true,
-        "sort_order": 1
-      }
-    ],
-    "specifications": [
-      {
-        "specification_name": "Model Number",
-        "specification_value": "BH-OC-007"
-      },
-      {
-        "specification_name": "Colour",
-        "specification_value": "Black & Grey"
-      },
-      {
-        "specification_name": "Style",
-        "specification_value": "Two-Tone Executive Office Chair"
+        "specification_value": "Comfort Plus Office Chair"
       },
       {
         "specification_name": "Listed Price",
