@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { cn } from "@/lib/cn";
 
 function Bone({ className }) {
@@ -31,7 +32,7 @@ export function PageSkeleton() {
         <span className="bh-loader-orbit-glint" />
         <span className="bh-loader-star bh-loader-star-one">✦</span>
         <span className="bh-loader-star bh-loader-star-two">✧</span>
-        <span className="bh-loader-chair" aria-hidden="true">♜</span>
+        <Image src="/images/new-year-office-hero.svg" alt="" width={170} height={95} priority className="bh-loader-chair-image" />
       </div>
       <p className="bh-loader-kicker">BEST HOMZ · NEW YEAR COLLECTION</p>
       <p className="bh-loader-title">Preparing Your</p>
