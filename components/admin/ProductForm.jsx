@@ -46,8 +46,14 @@ export function ProductForm({ product, categories, subcategories = [] }) {
       {product?.id && <input type="hidden" name="id" value={product.id} />}
       <FormField label="Name" htmlFor="name" required><Input id="name" name="name" required defaultValue={product?.name || ""} /></FormField>
       <FormField label="Slug" htmlFor="slug" required><Input id="slug" name="slug" required defaultValue={product?.slug || ""} /></FormField>
+      <FormField label="Model / SKU" htmlFor="sku" required><Input id="sku" name="sku" required defaultValue={product?.sku || ""} /></FormField>
       <FormField label="Short description" htmlFor="short_description"><Input id="short_description" name="short_description" defaultValue={product?.short_description || ""} /></FormField>
       <FormField label="Description" htmlFor="description"><Textarea id="description" name="description" rows={4} defaultValue={product?.description || ""} /></FormField>
+      <FormField label="Material / upholstery notes" htmlFor="material_summary"><Input id="material_summary" name="material_summary" defaultValue={product?.material_summary || ""} placeholder="Describe verified material details" /></FormField>
+      <FormField label="Warranty" htmlFor="warranty"><Input id="warranty" name="warranty" defaultValue={product?.warranty || ""} /></FormField>
+      <FormField label="Care instructions" htmlFor="care_instructions"><Input id="care_instructions" name="care_instructions" defaultValue={product?.care_instructions || ""} /></FormField>
+      <FormField label="Dimensions (optional)" htmlFor="dimensions"><Input id="dimensions" name="dimensions" defaultValue={typeof product?.dimensions === "string" ? product.dimensions : product?.dimensions?.value || ""} placeholder="W × D × H (confirm with supplier)" /></FormField>
+      <FormField label="Specifications (one per line: Name: Value)" htmlFor="specifications"><Textarea id="specifications" name="specifications" rows={5} defaultValue={(product?.product_specifications || []).map((spec) => `${spec.specification_name}: ${spec.specification_value}`).join("\n")} placeholder={"Model Number: BH-OC-001\nColour: Black\nChair Style: Executive"} /></FormField>
       <FormField label="Category" htmlFor="category_id">
         <Select
           id="category_id"
