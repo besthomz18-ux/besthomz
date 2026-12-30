@@ -64,7 +64,7 @@ export function ProductPurchasePanel({ product, category }) {
           ) : (
             <button
               type="button"
-              disabled={addingToCart}
+              disabled
               onClick={() =>
                 startAddingToCart(async () => {
                   await addToCart({ productId: product.id, slug: product.slug });
@@ -73,7 +73,7 @@ export function ProductPurchasePanel({ product, category }) {
               className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-bh-sage/95 px-6 font-semibold text-bh-green shadow-[inset_0_1px_0_rgba(255,255,255,0.6),0_8px_22px_rgba(27,61,47,0.08)] bh-focus-ring max-lg:h-14 max-lg:text-[0.9375rem] sm:flex-1 lg:h-10 lg:text-[length:var(--bh-text-body)] disabled:cursor-not-allowed disabled:opacity-70"
             >
               <ShoppingBag className="h-4 w-4 shrink-0 max-lg:h-[1.125rem] max-lg:w-[1.125rem]" aria-hidden />
-              {addingToCart ? "Adding..." : "Add to Cart"}
+              Cart Unavailable
             </button>
           )}
           <button
