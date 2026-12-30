@@ -4,6 +4,7 @@ import { BottomNav } from "@/components/layout/BottomNav";
 import { QuoteProvider } from "@/components/providers/QuoteProvider";
 import { CommerceProvider } from "@/components/providers/CommerceProvider";
 import { GuestCommerceSync } from "@/components/commerce/GuestCommerceSync";
+import { NewYearIntroLoader } from "@/components/ui/NewYearIntroLoader";
 
 export function SiteShell({
   children,
@@ -15,6 +16,7 @@ export function SiteShell({
 }) {
   return (
     <QuoteProvider>
+      <NewYearIntroLoader />
       <CommerceProvider
         initialCartCount={cartCount}
         initialCartProductKeys={cartProductKeys}
