@@ -50,7 +50,8 @@ export function ProductPurchaseBar({ product }) {
           ) : (
             <button
               type="button"
-              disabled\n              aria-label="Cart currently unavailable"
+              disabled
+              aria-label="Cart currently unavailable"
               className="inline-flex h-12 min-h-12 min-w-0 flex-1 items-center justify-center gap-2 rounded-full bg-bh-sage/95 px-4 text-[0.9375rem] font-semibold leading-none text-bh-green shadow-[inset_0_1px_0_rgba(255,255,255,0.55)] bh-focus-ring"
             >
               <ShoppingBag className="h-[1.125rem] w-[1.125rem] shrink-0" aria-hidden />
@@ -61,7 +62,8 @@ export function ProductPurchaseBar({ product }) {
           {SHOW_PRICES && CHECKOUT_ENABLED ? (
             <button
               type="button"
-              disabled\n              onClick={async () => {
+              disabled
+              onClick={async () => {
                 const result = isInCart
                   ? { ok: true }
                   : await addToCart({ productId: product.id, slug: product.slug });
