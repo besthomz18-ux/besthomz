@@ -88,7 +88,8 @@ export async function fetchCart() {
   return { ok: true, cart: data, error: error?.message };
 }
 
-export async function addToCart({ productId, variantId = null, quantity = 1 }) {\n  return { ok: false, error: "Cart is currently unavailable. Please request a quote instead." };
+export async function addToCart({ productId, variantId = null, quantity = 1 }) {
+  return { ok: false, error: "Cart is currently unavailable. Please request a quote instead." };
   if (!isUuid(productId)) {
     return { ok: false, error: "Sign in or import catalog to save this item." };
   }
