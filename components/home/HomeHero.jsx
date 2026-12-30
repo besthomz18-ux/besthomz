@@ -71,11 +71,19 @@ function HomeHeroMobile() {
           <p className="mt-2 max-w-sm bh-type-body text-bh-muted">
             Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
-          <div className="mt-4 inline-flex items-center gap-3 rounded-2xl border border-bh-gold/40 bg-white/90 px-4 py-2.5 shadow-sm backdrop-blur-sm">
-            <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-bh-green">Office chairs from</span>
-            <span className="text-2xl font-bold tracking-tight text-bh-green">₹7,900*</span>
+          <div className="mt-4 inline-flex animate-[bh-offer-glow_2.4s_ease-in-out_infinite] flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-4 py-3 shadow-[0_10px_28px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
+            <span className="inline-flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.14em] text-bh-green">
+              <span className="rounded-full bg-bh-green px-2 py-0.5 text-[9px] text-white">New Year Offer</span>
+              Limited-time deal
+            </span>
+            <span className="flex items-baseline gap-2">
+              <span className="text-sm font-semibold text-bh-muted line-through">₹9,000</span>
+              <span className="text-3xl font-extrabold tracking-tight text-bh-green">₹7,900</span>
+              <span className="text-[10px] font-bold text-bh-green">Save ₹1,100</span>
+            </span>
+            <span className="text-[10px] font-semibold text-bh-charcoal">2-year warranty + service support</span>
           </div>
-          <p className="mt-2 text-[10px] font-medium text-bh-muted">*Starting price based on listed catalogue. Confirm availability and price.</p>
+          <p className="mt-1.5 text-[10px] font-medium text-bh-muted">Offer price on selected office chair. Confirm stock and terms.</p>
           <HeroActions mobile />
           <HeroBenefits mobile />
         </div>
@@ -110,11 +118,19 @@ function HomeHeroDesktop() {
           <p className="mt-4 max-w-md bh-type-body text-bh-muted lg:text-[length:var(--bh-text-body)]">
             Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
-          <div className="mt-5 inline-flex items-center gap-4 rounded-2xl border border-bh-gold/50 bg-white/90 px-5 py-3 shadow-[0_8px_26px_rgba(27,61,47,0.08)] backdrop-blur-sm">
-            <span className="text-xs font-bold uppercase tracking-[0.14em] text-bh-green">Office chairs from</span>
-            <span className="text-3xl font-bold tracking-tight text-bh-green">₹7,900*</span>
+          <div className="mt-5 inline-flex animate-[bh-offer-glow_2.4s_ease-in-out_infinite] flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-5 py-3 shadow-[0_10px_30px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
+            <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.15em] text-bh-green">
+              <span className="rounded-full bg-bh-green px-2.5 py-1 text-[9px] text-white">New Year Offer</span>
+              Limited-time office chair deal
+            </span>
+            <span className="flex items-baseline gap-3">
+              <span className="text-base font-semibold text-bh-muted line-through">₹9,000</span>
+              <span className="text-4xl font-extrabold tracking-tight text-bh-green">₹7,900</span>
+              <span className="text-xs font-bold text-bh-green">Save ₹1,100</span>
+            </span>
+            <span className="text-xs font-semibold text-bh-charcoal">Includes 2-year warranty + service support</span>
           </div>
-          <p className="mt-2 text-[11px] font-medium text-bh-muted">*Starting price based on listed catalogue. Confirm availability and price.</p>
+          <p className="mt-2 text-[11px] font-medium text-bh-muted">Offer price on selected office chair. Confirm stock and terms.</p>
           <HeroActions />
           <HeroBenefits />
         </div>
