@@ -47,7 +47,7 @@ function HomeHeroMobile() {
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
         fill
         priority
-        className="bh-chair-float object-cover object-[62%_center] px-0 py-0"
+        className="bh-chair-float object-contain object-bottom px-5 pb-5 pt-16 sm:px-8"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
@@ -84,14 +84,14 @@ function HomeHeroMobile() {
 
 function HomeHeroDesktop() {
   return (
-    <section className="bh-new-year-hero relative min-h-[30rem] overflow-hidden bg-bh-cream">
+    <section className="bh-new-year-hero relative min-h-[34rem] overflow-hidden bg-bh-cream lg:min-h-[36rem]">
       <div className="absolute inset-y-0 right-0 w-full bg-gradient-to-br from-[#f5f0e7] via-[#eee7da] to-[#d9d0c1] lg:w-[58%]">
         <Image
           src={HERO_IMAGE}
           alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
           fill
           priority
-          className="bh-chair-float object-cover object-[58%_center] px-0 py-0"
+          className="bh-chair-float object-contain object-bottom px-10 pb-8 pt-8 xl:px-16"
           sizes="(max-width: 1024px) 100vw, 58vw"
         />
       </div>
@@ -109,7 +109,7 @@ function HomeHeroDesktop() {
         <span className="mt-1 text-[9px] font-bold uppercase leading-tight tracking-wider">Warranty</span>
         <span className="mt-1 text-[8px] leading-tight text-[#f1d99d]">With service support</span>
       </div>
-      <PageContainer className="relative flex min-h-[30rem] flex-col justify-center py-8 lg:py-10">
+      <PageContainer className="relative flex min-h-[34rem] flex-col justify-center py-10 lg:min-h-[36rem] lg:py-12">
         <div className="max-w-xl">
           <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-3">
