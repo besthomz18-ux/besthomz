@@ -74,6 +74,33 @@ export async function adminSaveProduct(formData) {
 
   const { data, error } = await query;
   if (error) return { ok: false, error: error.message };
+
+  const specificationText = formData.get("specifications")?.toString() || "";
+  const specifications = specificationText
+    .split(/\r?\n/)
+    .map((line) => {
+      const separator = line.indexOf(":");
+      if (separator < 1) return null;
+      const specification_name = line.slice(0, separator).trim().slice(0, 100);
+      const specification_value = line.slice(separator + 1).trim().slice(0, 500);
+      return specification_name && specification_value ? { product_id: data.id, specification_name, specification_value } : null;
+    })
+    .filter(Boolean)
+    .map((item, index) => ({ ...item, sort_order: index }));
+
+  const { error: clearSpecificationsError } = await supabase
+    .from("product_specifications")
+    .delete()
+    .eq("product_id", data.id);
+  if (clearSpecificationsError) return { ok: false, error: clearSpecificationsError.message };
+
+  if (specifications.length) {
+    const { error: specificationError } = await supabase
+      .from("product_specifications")
+      .insert(specifications);
+    if (specificationError) return { ok: false, error: specificationError.message };
+  }
+
   revalidatePath("/admin/products");
   if (data?.id) revalidatePath(`/admin/products/${data.id}/edit`);
   return { ok: true, id: data?.id };
