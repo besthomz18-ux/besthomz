@@ -20,14 +20,14 @@ export default async function AdminEditProductPage({ params }) {
     { data: categories, error: categoriesError },
     { data: subcategories, error: subcategoriesError },
     { data: images, error: imagesError },
-    { data: pricing, error: pricingError },
+    { data: pricing, error: pricingError },\n    { data: specifications, error: specificationsError },
   ] = await Promise.all([
     supabase.from("categories").select("id, name").order("name"),
     supabase.from("subcategories").select("id, name, category_id").order("name"),
     supabase.from("product_images").select("*").eq("product_id", id).order("sort_order"),
-    supabase.from("product_pricing").select("*").eq("product_id", id).is("variant_id", null).maybeSingle(),
+    supabase.from("product_pricing").select("*").eq("product_id", id).is("variant_id", null).maybeSingle(),\n    supabase.from("product_specifications").select("*").eq("product_id", id).order("sort_order"),
   ]);
-  const optionsError = categoriesError || subcategoriesError || imagesError || pricingError;
+  const optionsError = categoriesError || subcategoriesError || imagesError || pricingError || specificationsError;
   if (optionsError) {
     console.error("[admin] Could not load product editor data", { code: optionsError.code });
     throw new Error("Unable to load product details. Check database permissions and try again.");
@@ -38,7 +38,7 @@ export default async function AdminEditProductPage({ params }) {
         <AdminPageHeader title="Edit product" description={product.name} />
         <AdminProductToolbar productId={product.id} status={product.status} />
       </div>
-      <ProductForm product={product} categories={categories ?? []} subcategories={subcategories ?? []} />
+      <ProductForm product={{ ...product, product_specifications: specifications ?? [] }} categories={categories ?? []} subcategories={subcategories ?? []} />
       <ProductImagesManager productId={product.id} images={images ?? []} />
       <ProductPricingForm productId={product.id} pricing={pricing} />
     </div>
