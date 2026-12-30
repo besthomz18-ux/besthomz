@@ -27,7 +27,7 @@ export async function adminSaveProductPricing(formData) {
     .maybeSingle();
   if (existingError) return { ok: false, error: existingError.message };
 
-  const payload = { product_id: productId, variant_id: null, price, currency, is_active };
+  const payload = { product_id: productId, variant_id: null, price, sale_price: price, currency, is_active };
 
   const { error } = existing?.id
     ? await supabase.from("product_pricing").update(payload).eq("id", existing.id)
