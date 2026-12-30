@@ -71,7 +71,7 @@ function HomeHeroMobile() {
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
-      <PageContainer className="relative flex min-h-[27rem] flex-col justify-end pb-5 pt-16 sm:min-h-[30rem] md:min-h-[32rem]">
+      <PageContainer className="relative flex min-h-[35rem] flex-col justify-end pb-5 pt-16 sm:min-h-[36rem] md:min-h-[38rem]">
         <div className="w-full max-w-md">
           <p className="bh-type-eyebrow font-semibold tracking-[0.18em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-2">
@@ -118,6 +118,18 @@ function HomeHeroDesktop() {
       </div>
       <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[62%] bg-gradient-to-r from-bh-warm-white via-bh-warm-white/95 to-bh-warm-white/0 lg:block" aria-hidden />
       <div className="pointer-events-none absolute inset-y-0 right-[48%] hidden w-[12%] bg-gradient-to-r from-bh-warm-white/95 to-transparent lg:block" aria-hidden />
+      <div className="pointer-events-none absolute left-[48%] top-[12%] z-20 hidden h-28 w-28 -translate-x-1/2 rotate-[-8deg] flex-col items-center justify-center rounded-full border-[3px] border-double border-[#d7b45e] bg-[#174b30] text-center text-white shadow-[0_12px_28px_rgba(27,61,47,.25)] lg:flex">
+        <span className="text-[9px] font-bold uppercase tracking-[.16em] text-[#f1d99d]">New Year</span>
+        <span className="font-serif text-lg font-bold leading-tight">Special</span>
+        <span className="font-serif text-lg font-bold leading-tight">Offer</span>
+        <span className="mt-1 h-px w-12 bg-[#d7b45e]" />
+      </div>
+      <div className="pointer-events-none absolute bottom-[12%] right-[5%] z-20 hidden w-28 rotate-[7deg] flex-col items-center rounded-2xl border border-[#e7d39b] bg-[#174b30] px-3 py-3 text-center text-white shadow-[0_14px_30px_rgba(27,61,47,.24)] lg:flex">
+        <ShieldCheck className="mb-1 h-6 w-6 text-[#f0d28d]" />
+        <span className="text-xl font-extrabold leading-none">2 YEAR</span>
+        <span className="mt-1 text-[9px] font-bold uppercase leading-tight tracking-wider">Warranty</span>
+        <span className="mt-1 text-[8px] leading-tight text-[#f1d99d]">With service support</span>
+      </div>
       <PageContainer className="relative flex min-h-[27rem] flex-col justify-center py-8 lg:py-10">
         <div className="max-w-xl">
           <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
