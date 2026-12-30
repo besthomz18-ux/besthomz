@@ -966,3 +966,8 @@
 }
 
 .bh-loader-chair-image { position: relative; z-index: 1; width: 9rem; height: 5rem; border-radius: .9rem; object-fit: cover; box-shadow: 0 8px 20px rgba(27,61,47,.16); animation: bh-loader-chair-float 2.2s ease-in-out infinite; }
+
+.bh-new-year-intro { position: fixed; inset: 0; z-index: 99999; display: grid; place-items: center; background: #f7f1e5; opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; }
+.bh-new-year-intro.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+.bh-new-year-intro .bh-new-year-loader { min-height: 100dvh; }
+@media (prefers-reduced-motion: reduce) { .bh-new-year-intro { transition: none; } }
