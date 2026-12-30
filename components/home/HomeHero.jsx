@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useEffect, useState } from "react";
 import { ArrowRight, FileText } from "lucide-react";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
@@ -139,9 +140,37 @@ function HomeHeroDesktop() {
   );
 }
 
+function NewYearPageCelebration() {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const showTimer = window.setTimeout(() => setVisible(true), 350);
+    const hideTimer = window.setTimeout(() => setVisible(false), 4300);
+    return () => {
+      window.clearTimeout(showTimer);
+      window.clearTimeout(hideTimer);
+    };
+  }, []);
+
+  if (!visible) return null;
+
+  return (
+    <div className="bh-new-year-celebration" aria-hidden="true">
+      <div className="bh-celebration-glow" />
+      <div className="bh-celebration-spark bh-celebration-spark-one">✦</div>
+      <div className="bh-celebration-spark bh-celebration-spark-two">✧</div>
+      <div className="bh-celebration-spark bh-celebration-spark-three">✦</div>
+      {Array.from({ length: 28 }, (_, index) => (
+        <span className="bh-confetti-piece" key={index} />
+      ))}
+    </div>
+  );
+}
+
 export function HomeHero() {
   return (
     <>
+      <NewYearPageCelebration />
       <div className="lg:hidden"><HomeHeroMobile /></div>
       <div className="hidden lg:block"><HomeHeroDesktop /></div>
     </>
