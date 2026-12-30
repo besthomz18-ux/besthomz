@@ -1,13 +1,13 @@
 [
   {
-    "name": "Ergonomic Office Chair",
+    "name": "Padded Executive Office Chair - Black",
     "slug": "office-chair-bh-oc-001",
     "sku": "BH-OC-001",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 7900,
-    "short_description": "A practical ergonomic office chair for everyday workspace comfort.",
-    "description": "Ergonomic Office Chair. Model BH-OC-001. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "Black padded executive upholstery with a high-back design for office seating.",
+    "description": "Padded Executive Office Chair - Black. Model BH-OC-001. Black padded executive upholstery with a high-back design for office seating. Request a quote to confirm current availability and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -17,10 +17,10 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Office chair",
+    "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-1-g1.webp",
+        "image_url": "/BestHomz/products/office-chair/office-chair-design-01.webp",
         "is_primary": true,
         "sort_order": 1
       }
@@ -36,7 +36,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Ergonomic Office Chair"
+        "specification_value": "Padded Executive Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -45,14 +45,14 @@
     ]
   },
   {
-    "name": "Executive Mesh Office Chair",
+    "name": "Button-Tufted Executive Office Chair - Black",
     "slug": "office-chair-bh-oc-002",
     "sku": "BH-OC-002",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 7900,
-    "short_description": "An executive mesh office chair designed for office and home workspaces.",
-    "description": "Executive Mesh Office Chair. Model BH-OC-002. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "Black button-tufted upholstery with a high-back executive design.",
+    "description": "Button-Tufted Executive Office Chair - Black. Model BH-OC-002. Black button-tufted upholstery with a high-back executive design. Request a quote to confirm current availability and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -62,10 +62,10 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Office chair",
+    "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-2-g1.webp",
+        "image_url": "/BestHomz/products/office-chair/office-chair-design-02.webp",
         "is_primary": true,
         "sort_order": 1
       }
@@ -81,7 +81,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Executive Mesh Office Chair"
+        "specification_value": "Button-Tufted Executive Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -90,14 +90,14 @@
     ]
   },
   {
-    "name": "Adjustable Task Chair",
+    "name": "Executive Office Chair - Burgundy",
     "slug": "office-chair-bh-oc-003",
     "sku": "BH-OC-003",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 8400,
-    "short_description": "An adjustable task chair for comfortable everyday desk work.",
-    "description": "Adjustable Task Chair. Model BH-OC-003. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "Burgundy upholstered executive office chair with a padded back and seat.",
+    "description": "Executive Office Chair - Burgundy. Model BH-OC-003. Burgundy upholstered executive office chair with a padded back and seat. Request a quote to confirm current availability and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -107,10 +107,10 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Office chair",
+    "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-3-g1.webp",
+        "image_url": "/BestHomz/products/office-chair/office-chair-design-03.webp",
         "is_primary": true,
         "sort_order": 1
       }
@@ -122,11 +122,11 @@
       },
       {
         "specification_name": "Colour",
-        "specification_value": "Wine Red"
+        "specification_value": "Burgundy"
       },
       {
         "specification_name": "Style",
-        "specification_value": "Adjustable Task Chair"
+        "specification_value": "Executive Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -135,14 +135,14 @@
     ]
   },
   {
-    "name": "High-Back Office Chair",
+    "name": "Executive Office Chair - Brown",
     "slug": "office-chair-bh-oc-004",
     "sku": "BH-OC-004",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 8400,
-    "short_description": "A high-back office chair for supportive seating in a professional workspace.",
-    "description": "High-Back Office Chair. Model BH-OC-004. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "Brown upholstered executive office chair with padded arms and seat.",
+    "description": "Executive Office Chair - Brown. Model BH-OC-004. Brown upholstered executive office chair with padded arms and seat. Request a quote to confirm current availability and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -152,10 +152,10 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Office chair",
+    "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-4-g1.webp",
+        "image_url": "/BestHomz/products/office-chair/office-chair-design-04.webp",
         "is_primary": true,
         "sort_order": 1
       }
@@ -167,11 +167,11 @@
       },
       {
         "specification_name": "Colour",
-        "specification_value": "Cognac Brown"
+        "specification_value": "Brown"
       },
       {
         "specification_name": "Style",
-        "specification_value": "High-Back Office Chair"
+        "specification_value": "Executive Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -180,14 +180,14 @@
     ]
   },
   {
-    "name": "Modern Swivel Office Chair",
+    "name": "Contoured Executive Office Chair - Black",
     "slug": "office-chair-bh-oc-005",
     "sku": "BH-OC-005",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 7900,
-    "short_description": "A modern swivel office chair for flexible everyday office use.",
-    "description": "Modern Swivel Office Chair. Model BH-OC-005. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "Black contoured upholstered executive office chair with a supportive padded back.",
+    "description": "Contoured Executive Office Chair - Black. Model BH-OC-005. Black contoured upholstered executive office chair with a supportive padded back. Request a quote to confirm current availability and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -197,10 +197,10 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Office chair",
+    "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-5-g1.webp",
+        "image_url": "/BestHomz/products/office-chair/office-chair-design-05.webp",
         "is_primary": true,
         "sort_order": 1
       }
@@ -216,7 +216,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Modern Swivel Office Chair"
+        "specification_value": "Contoured Executive Office Chair"
       },
       {
         "specification_name": "Listed Price",
@@ -225,14 +225,14 @@
     ]
   },
   {
-    "name": "Comfort Plus Office Chair",
+    "name": "Button-Tufted Executive Office Chair - Burgundy",
     "slug": "office-chair-bh-oc-006",
     "sku": "BH-OC-006",
     "category": "Office Chair",
     "category_slug": "office-chairs",
     "price": 8400,
-    "short_description": "A comfort-focused office chair for everyday seating.",
-    "description": "Comfort Plus Office Chair. Model BH-OC-006. Request a quote to confirm current availability, finish and delivery details.",
+    "short_description": "Burgundy button-tufted upholstered executive office chair with padded arms.",
+    "description": "Button-Tufted Executive Office Chair - Burgundy. Model BH-OC-006. Burgundy button-tufted upholstered executive office chair with padded arms. Request a quote to confirm current availability and delivery details.",
     "status": "active",
     "is_featured": true,
     "is_new": true,
@@ -242,10 +242,10 @@
     "price_uncertain": false,
     "currency": "INR",
     "price_type": "Listed price",
-    "material_summary": "Office chair",
+    "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz/products/office-chair/office-chair-design-6-g1.webp",
+        "image_url": "/BestHomz/products/office-chair/office-chair-design-06.webp",
         "is_primary": true,
         "sort_order": 1
       }
@@ -261,7 +261,7 @@
       },
       {
         "specification_name": "Style",
-        "specification_value": "Comfort Plus Office Chair"
+        "specification_value": "Button-Tufted Executive Office Chair"
       },
       {
         "specification_name": "Listed Price",
