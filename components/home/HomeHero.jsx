@@ -86,7 +86,8 @@ function HomeHeroMobile() {
 function HomeHeroDesktop() {
   return (
     <section className="bh-new-year-hero relative min-h-[34rem] overflow-hidden bg-bh-cream lg:min-h-[36rem]">
-      <div className="absolute inset-y-0 right-0 w-full bg-gradient-to-br from-[#f5f0e7] via-[#eee7da] to-[#d9d0c1] lg:w-[58%]">
+      <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-center" sizes="100vw" />
+      <div className="absolute inset-y-0 right-0 w-full bg-transparent lg:w-[58%]">
         <Image
           src={HERO_IMAGE}
           alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
