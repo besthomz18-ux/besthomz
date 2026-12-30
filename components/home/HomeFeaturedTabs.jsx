@@ -23,7 +23,6 @@ const OFFICE_PICK_SLUGS = new Set([
   "office-chair-bh-oc-004",
   "office-chair-bh-oc-005",
   "office-chair-bh-oc-006",
-  "office-chair-bh-oc-007",
 ]);
 
 function matchesTab(product, tab) {
