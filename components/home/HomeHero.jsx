@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { ArrowRight, FileText } from "lucide-react";
+import { ArrowRight, FileText, ShieldCheck, SlidersHorizontal, Award, Building2 } from "lucide-react";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
@@ -39,19 +39,29 @@ function HeroActions({ mobile = false }) {
 }
 
 function HeroBenefits({ mobile = false }) {
-  const benefits = ["Ergonomic Comfort", "Adjustable Support", "Premium Quality", "Corporate & Bulk Orders"];
+  const benefits = [
+    { label: "Ergonomic Comfort", Icon: ShieldCheck },
+    { label: "Adjustable Support", Icon: SlidersHorizontal },
+    { label: "Premium Quality", Icon: Award },
+    { label: "Corporate & Bulk Orders", Icon: Building2 },
+  ];
   return (
     <div className={mobile
-      ? "mt-4 grid grid-cols-4 gap-2 text-center text-[10px] font-semibold leading-tight text-bh-charcoal sm:text-xs"
-      : "mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium text-bh-text/85"}>
-      {benefits.map((benefit) => <span key={benefit}>{benefit}</span>)}
+      ? "mt-4 grid grid-cols-4 divide-x divide-bh-green/15 border-t border-bh-green/15 pt-3 text-center"
+      : "mt-5 grid max-w-xl grid-cols-4 divide-x divide-bh-green/15 border-t border-bh-green/15 pt-3"}>
+      {benefits.map(({ label, Icon }) => (
+        <span key={label} className="flex flex-col items-center gap-1 px-1 text-[9px] font-semibold leading-tight text-bh-charcoal sm:text-[10px]">
+          <Icon className="h-4 w-4 text-bh-green" strokeWidth={1.7} aria-hidden />
+          <span>{label}</span>
+        </span>
+      ))}
     </div>
   );
 }
 
 function HomeHeroMobile() {
   return (
-    <section className="relative min-h-[27rem] overflow-hidden bg-bh-cream sm:min-h-[30rem] md:min-h-[32rem]">
+    <section className="bh-new-year-hero relative min-h-[35rem] overflow-hidden bg-bh-cream sm:min-h-[36rem] md:min-h-[38rem]">
       <Image
         src={HERO_IMAGE}
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
@@ -72,7 +82,7 @@ function HomeHeroMobile() {
           <p className="mt-2 max-w-sm bh-type-body text-bh-muted">
             Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
-          <div className="mt-4 inline-flex bh-offer-card animate-[bh-offer-glow_2.4s_ease-in-out_infinite] flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-4 py-3 shadow-[0_10px_28px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
+          <div className="bh-offer-card mt-4 inline-flex flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-4 py-3 shadow-[0_10px_28px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
             <span className="inline-flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.14em] text-bh-green">
               <span className="rounded-full bg-bh-green px-2 py-0.5 text-[9px] text-white">New Year Offer</span>
               Limited-time deal
@@ -95,7 +105,7 @@ function HomeHeroMobile() {
 
 function HomeHeroDesktop() {
   return (
-    <section className="relative min-h-[36rem] overflow-hidden bg-bh-cream">
+    <section className="bh-new-year-hero relative min-h-[27rem] overflow-hidden bg-bh-cream">
       <div className="absolute inset-y-0 right-0 w-full bg-gradient-to-br from-[#f5f0e7] via-[#eee7da] to-[#d9d0c1] lg:w-[58%]">
         <Image
           src={HERO_IMAGE}
@@ -108,7 +118,7 @@ function HomeHeroDesktop() {
       </div>
       <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[62%] bg-gradient-to-r from-bh-warm-white via-bh-warm-white/95 to-bh-warm-white/0 lg:block" aria-hidden />
       <div className="pointer-events-none absolute inset-y-0 right-[48%] hidden w-[12%] bg-gradient-to-r from-bh-warm-white/95 to-transparent lg:block" aria-hidden />
-      <PageContainer className="relative flex min-h-[36rem] flex-col justify-center py-14">
+      <PageContainer className="relative flex min-h-[27rem] flex-col justify-center py-8 lg:py-10">
         <div className="max-w-xl">
           <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-3">
@@ -119,7 +129,7 @@ function HomeHeroDesktop() {
           <p className="mt-4 max-w-md bh-type-body text-bh-muted lg:text-[length:var(--bh-text-body)]">
             Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
-          <div className="mt-5 inline-flex animate-[bh-offer-glow_2.4s_ease-in-out_infinite] flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-5 py-3 shadow-[0_10px_30px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
+          <div className="bh-offer-card mt-4 inline-flex flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-5 py-3 shadow-[0_10px_30px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
             <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.15em] text-bh-green">
               <span className="rounded-full bg-bh-green px-2.5 py-1 text-[9px] text-white">New Year Offer</span>
               Limited-time office chair deal
