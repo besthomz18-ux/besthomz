@@ -964,3 +964,5 @@
     animation: none !important;
   }
 }
+
+.bh-loader-chair-image { position: relative; z-index: 1; width: 9rem; height: 5rem; border-radius: .9rem; object-fit: cover; box-shadow: 0 8px 20px rgba(27,61,47,.16); animation: bh-loader-chair-float 2.2s ease-in-out infinite; }
