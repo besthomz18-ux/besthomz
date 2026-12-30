@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
 const HERO_IMAGE = "/Products/OFFICE%20CHAIR/OC-1021-7900/01_front.webp";
+const HERO_BACKGROUND = "/images/besthomz-newyear-office-bg.webp";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
@@ -47,7 +48,7 @@ function HomeHeroMobile() {
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
         fill
         priority
-        className="bh-chair-float object-contain object-bottom px-5 pb-5 pt-16 sm:px-8"
+        className="bh-chair-float object-contain object-bottom px-5 pb-5 pt-16 mix-blend-multiply sm:px-8"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
@@ -91,7 +92,7 @@ function HomeHeroDesktop() {
           alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
           fill
           priority
-          className="bh-chair-float object-contain object-bottom px-10 pb-8 pt-8 xl:px-16"
+          className="bh-chair-float object-contain object-bottom px-10 pb-8 pt-8 mix-blend-multiply xl:px-16"
           sizes="(max-width: 1024px) 100vw, 58vw"
         />
       </div>
