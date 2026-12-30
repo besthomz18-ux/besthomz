@@ -48,11 +48,11 @@ function HomeHeroMobile() {
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
         fill
         priority
-        className="bh-chair-float object-contain object-bottom px-5 pb-5 pt-16 mix-blend-multiply sm:px-8"
+        className="bh-chair-float object-contain object-[center_28%] px-5 pb-[17rem] pt-12 mix-blend-multiply sm:px-8 sm:pb-[18rem] md:pb-[16rem]"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
-      <PageContainer className="relative flex min-h-[35rem] flex-col justify-end pb-5 pt-16 sm:min-h-[36rem] md:min-h-[38rem]">
+      <PageContainer className="relative z-10 flex min-h-[43rem] flex-col justify-end pb-5 pt-16 sm:min-h-[45rem] md:min-h-[42rem]">
         <div className="w-full max-w-md">
           <p className="bh-type-eyebrow font-semibold tracking-[0.18em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-2">
@@ -110,7 +110,7 @@ function HomeHeroDesktop() {
         <span className="mt-1 text-[9px] font-bold uppercase leading-tight tracking-wider">Warranty</span>
         <span className="mt-1 text-[8px] leading-tight text-[#f1d99d]">With service support</span>
       </div>
-      <PageContainer className="relative flex min-h-[34rem] flex-col justify-center py-10 lg:min-h-[36rem] lg:py-12">
+      <PageContainer className="relative z-10 flex min-h-[34rem] flex-col justify-center py-10 lg:min-h-[36rem] lg:py-12">
         <div className="max-w-xl">
           <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-3">
