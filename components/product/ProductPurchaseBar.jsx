@@ -50,18 +50,18 @@ export function ProductPurchaseBar({ product }) {
           ) : (
             <button
               type="button"
-              onClick={() => addToCart({ productId: product.id, slug: product.slug })}
+              disabled\n              aria-label="Cart currently unavailable"
               className="inline-flex h-12 min-h-12 min-w-0 flex-1 items-center justify-center gap-2 rounded-full bg-bh-sage/95 px-4 text-[0.9375rem] font-semibold leading-none text-bh-green shadow-[inset_0_1px_0_rgba(255,255,255,0.55)] bh-focus-ring"
             >
               <ShoppingBag className="h-[1.125rem] w-[1.125rem] shrink-0" aria-hidden />
-              <span className="truncate">Add to Cart</span>
+              <span className="truncate">Cart Unavailable</span>
             </button>
           )}
 
           {SHOW_PRICES && CHECKOUT_ENABLED ? (
             <button
               type="button"
-              onClick={async () => {
+              disabled\n              onClick={async () => {
                 const result = isInCart
                   ? { ok: true }
                   : await addToCart({ productId: product.id, slug: product.slug });
@@ -69,7 +69,7 @@ export function ProductPurchaseBar({ product }) {
               }}
               className="inline-flex h-12 min-h-12 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full bg-bh-green px-4 text-[0.9375rem] font-semibold leading-none text-white shadow-[0_8px_22px_rgba(27,61,47,0.22)] bh-focus-ring"
             >
-              <span className="truncate">Buy now</span>
+              <span className="truncate">Checkout Unavailable</span>
               <ArrowRight className="h-[1.125rem] w-[1.125rem] shrink-0" aria-hidden />
             </button>
           ) : (
