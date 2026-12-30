@@ -57,7 +57,7 @@ function HomeHeroMobile() {
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
         fill
         priority
-        className="object-contain object-center px-4 py-5"
+        className="bh-chair-float object-contain object-center px-4 py-5"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
@@ -72,7 +72,7 @@ function HomeHeroMobile() {
           <p className="mt-2 max-w-sm bh-type-body text-bh-muted">
             Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
-          <div className="mt-4 inline-flex animate-[bh-offer-glow_2.4s_ease-in-out_infinite] flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-4 py-3 shadow-[0_10px_28px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
+          <div className="mt-4 inline-flex bh-offer-card animate-[bh-offer-glow_2.4s_ease-in-out_infinite] flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-4 py-3 shadow-[0_10px_28px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
             <span className="inline-flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.14em] text-bh-green">
               <span className="rounded-full bg-bh-green px-2 py-0.5 text-[9px] text-white">New Year Offer</span>
               Limited-time deal
@@ -102,7 +102,7 @@ function HomeHeroDesktop() {
           alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
           fill
           priority
-          className="object-contain object-center px-4 py-5 lg:px-8 lg:py-8"
+          className="bh-chair-float object-contain object-center px-4 py-5 lg:px-8 lg:py-8"
           sizes="(max-width: 1024px) 100vw, 58vw"
         />
       </div>
