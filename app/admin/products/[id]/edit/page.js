@@ -20,12 +20,14 @@ export default async function AdminEditProductPage({ params }) {
     { data: categories, error: categoriesError },
     { data: subcategories, error: subcategoriesError },
     { data: images, error: imagesError },
-    { data: pricing, error: pricingError },\n    { data: specifications, error: specificationsError },
+    { data: pricing, error: pricingError },
+    { data: specifications, error: specificationsError },
   ] = await Promise.all([
     supabase.from("categories").select("id, name").order("name"),
     supabase.from("subcategories").select("id, name, category_id").order("name"),
     supabase.from("product_images").select("*").eq("product_id", id).order("sort_order"),
-    supabase.from("product_pricing").select("*").eq("product_id", id).is("variant_id", null).maybeSingle(),\n    supabase.from("product_specifications").select("*").eq("product_id", id).order("sort_order"),
+    supabase.from("product_pricing").select("*").eq("product_id", id).is("variant_id", null).maybeSingle(),
+    supabase.from("product_specifications").select("*").eq("product_id", id).order("sort_order"),
   ]);
   const optionsError = categoriesError || subcategoriesError || imagesError || pricingError || specificationsError;
   if (optionsError) {
