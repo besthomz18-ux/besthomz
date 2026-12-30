@@ -6,7 +6,7 @@ import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
-const HERO_IMAGE = "/BestHomz/Homepage/hero/office-chair-new-year.png";
+const HERO_IMAGE = "/BestHomz/Homepage/hero/office-chair-new-year.svg";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
