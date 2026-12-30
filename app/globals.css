@@ -971,3 +971,48 @@
 .bh-new-year-intro.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
 .bh-new-year-intro .bh-new-year-loader { min-height: 100dvh; }
 @media (prefers-reduced-motion: reduce) { .bh-new-year-intro { transition: none; } }
+
+
+/* Responsive New Year loader and hero refinements */
+.bh-new-year-intro {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: max(env(safe-area-inset-top), 1rem) 1rem max(env(safe-area-inset-bottom), 1rem);
+}
+.bh-new-year-intro .bh-new-year-loader {
+  min-height: calc(100svh - 2rem);
+  justify-content: center;
+  padding: clamp(1.5rem, 5vh, 3.5rem) 1rem;
+}
+.bh-loader-chair-image {
+  width: clamp(7rem, 25vw, 10rem);
+  height: clamp(7rem, 25vw, 10rem);
+  object-fit: contain;
+  border-radius: 1rem;
+  background: rgba(255,255,255,.6);
+}
+.bh-new-year-hero {
+  isolation: isolate;
+}
+@media (max-width: 639px) {
+  .bh-new-year-intro .bh-loader-orbit {
+    width: min(42vw, 10rem);
+    margin-bottom: 1.1rem;
+  }
+  .bh-new-year-intro .bh-loader-kicker {
+    font-size: .58rem;
+    letter-spacing: .14em;
+  }
+  .bh-new-year-intro .bh-loader-caption {
+    max-width: 18rem;
+    font-size: .68rem;
+  }
+  .bh-new-year-hero .bh-offer-card {
+    max-width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bh-loader-chair-image {
+    animation: none !important;
+  }
+}
