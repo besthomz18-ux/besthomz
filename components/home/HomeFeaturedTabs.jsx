@@ -40,7 +40,7 @@ function shuffleProducts(products) {
 }
 
 export function HomeFeaturedTabs({ products }) {
-  const [active, setActive] = useState("All");
+  const [active, setActive] = useState("Office");
   const [newArrivalProducts, setNewArrivalProducts] = useState([]);
   const filtered = useMemo(() => {
     const source = active === "New Arrivals" ? newArrivalProducts : products || [];
@@ -62,7 +62,7 @@ export function HomeFeaturedTabs({ products }) {
       <div className="lg:hidden">
         <div className="mb-3 flex items-center justify-between gap-3">
           <h2 className="min-w-0 font-sans text-[length:var(--bh-text-h2)] font-semibold leading-tight text-bh-charcoal">
-            Featured Products
+            {active === "Office" ? "Office Chair Best Picks" : "Featured Products"}
           </h2>
           <Link
             href="/furniture"
@@ -109,8 +109,8 @@ export function HomeFeaturedTabs({ products }) {
       <div className="hidden lg:block">
         <div className="mb-6 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-end gap-4">
           <div className="col-start-1">
-            <h2 className="bh-type-h2">Featured Products</h2>
-            <p className="mt-1 bh-type-body text-bh-muted">Handpicked designs for modern living.</p>
+            <h2 className="bh-type-h2">{active === "Office" ? "Office Chair Best Picks" : "Featured Products"}</h2>
+            <p className="mt-1 bh-type-body text-bh-muted">Ergonomic comfort and everyday value, with office chairs from ₹7,900.</p>
           </div>
 
           <div className="col-start-2 justify-self-center">
