@@ -115,7 +115,7 @@ export function HomeFeaturedMobileCard({
           ) : (
             <button
               type="button"
-              disabled={addingToCart}
+              disabled
               className="inline-flex h-9 w-full items-center justify-center gap-1 rounded-full bg-bh-green px-2 text-[length:var(--bh-text-small)] font-semibold text-white bh-focus-ring disabled:cursor-not-allowed disabled:opacity-70"
               onClick={() =>
                 startAddingToCart(async () => {
@@ -124,7 +124,7 @@ export function HomeFeaturedMobileCard({
               }
             >
               <ShoppingBag className="h-3.5 w-3.5 shrink-0" aria-hidden />
-              {addingToCart ? "Adding..." : "Add to Cart"}
+              Cart Unavailable
             </button>
           )}
         </div>
