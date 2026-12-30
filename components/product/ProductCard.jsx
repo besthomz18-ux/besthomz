@@ -65,7 +65,7 @@ export function ProductCard({
     });
   };
 
-  const cartButtonLabel = addingToCart ? "Adding..." : "Add to Cart";
+  const cartButtonLabel = "Cart Unavailable";
 
   return (
     <article
@@ -217,7 +217,7 @@ export function ProductCard({
               ) : (
                 <button
                   type="button"
-                  disabled={addingToCart}
+                  disabled
                   onClick={handleCart}
                   className="inline-flex min-h-[2.75rem] w-full items-center justify-center gap-1.5 rounded-full bg-bh-green px-3 py-2 text-[0.8125rem] font-semibold text-white shadow-[0_6px_16px_rgba(27,61,47,0.2)] bh-focus-ring disabled:cursor-not-allowed disabled:opacity-70 sm:text-xs"
                 >
@@ -245,7 +245,7 @@ export function ProductCard({
               ) : (
                 <button
                   type="button"
-                  disabled={addingToCart}
+                  disabled
                   onClick={handleCart}
                   className="inline-flex min-h-[2.75rem] flex-1 items-center justify-center gap-1.5 rounded-full bg-bh-green px-2.5 py-2 text-[0.8125rem] font-semibold leading-tight text-white shadow-[0_6px_16px_rgba(27,61,47,0.2)] bh-focus-ring disabled:cursor-not-allowed disabled:opacity-70 sm:px-3 sm:text-xs lg:min-h-0"
                 >
@@ -287,7 +287,7 @@ export function ProductCard({
               ) : (
                 <button
                   type="button"
-                  disabled={addingToCart}
+                  disabled
                   onClick={handleCart}
                   className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-full bg-bh-green px-3.5 py-2 text-xs font-semibold text-white shadow-[0_6px_16px_rgba(27,61,47,0.2)] bh-focus-ring disabled:cursor-not-allowed disabled:opacity-70"
                 >
@@ -327,7 +327,7 @@ export function ProductCard({
                   variant="primary"
                   size="sm"
                   className="flex-1"
-                  disabled={addingToCart}
+                  disabled
                   onClick={handleCart}
                   icon={<ShoppingBag className="h-3.5 w-3.5" />}
                 >
