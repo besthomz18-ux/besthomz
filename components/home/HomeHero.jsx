@@ -62,15 +62,20 @@ function HomeHeroMobile() {
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
       <PageContainer className="relative flex min-h-[27rem] flex-col justify-end pb-5 pt-16 sm:min-h-[30rem] md:min-h-[32rem]">
         <div className="w-full max-w-md">
-          <p className="bh-type-eyebrow font-semibold tracking-[0.18em] text-bh-green">NEW YEAR · OFFICE CHAIR COLLECTION</p>
+          <p className="bh-type-eyebrow font-semibold tracking-[0.18em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-2">
-            Work Better.
+            A Better Year
             <br />
-            Sit Better.
+            <span className="text-bh-green">Starts Here.</span>
           </h1>
           <p className="mt-2 max-w-sm bh-type-body text-bh-muted">
-            Start the New Year with ergonomic comfort and premium seating for your workspace.
+            Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
+          <div className="mt-4 inline-flex items-center gap-3 rounded-2xl border border-bh-gold/40 bg-white/90 px-4 py-2.5 shadow-sm backdrop-blur-sm">
+            <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-bh-green">Office chairs from</span>
+            <span className="text-2xl font-bold tracking-tight text-bh-green">₹7,900*</span>
+          </div>
+          <p className="mt-2 text-[10px] font-medium text-bh-muted">*Starting price based on listed catalogue. Confirm availability and price.</p>
           <HeroActions mobile />
           <HeroBenefits mobile />
         </div>
@@ -94,15 +99,20 @@ function HomeHeroDesktop() {
       <div className="pointer-events-none absolute inset-y-0 left-[44%] w-[16%] bg-gradient-to-r from-bh-warm-white/60 to-transparent" aria-hidden />
       <PageContainer className="relative flex min-h-[36rem] flex-col justify-center py-14">
         <div className="max-w-xl">
-          <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR · OFFICE CHAIR COLLECTION</p>
+          <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-3">
-            Work Better.
+            A Better Year
             <br />
-            <span className="text-bh-green">Sit Better.</span>
+            <span className="text-bh-green">Starts Here.</span>
           </h1>
           <p className="mt-4 max-w-md bh-type-body text-bh-muted lg:text-[length:var(--bh-text-body)]">
-            Start the New Year with ergonomic comfort and premium office seating designed for modern workspaces.
+            Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
+          <div className="mt-5 inline-flex items-center gap-4 rounded-2xl border border-bh-gold/50 bg-white/90 px-5 py-3 shadow-[0_8px_26px_rgba(27,61,47,0.08)] backdrop-blur-sm">
+            <span className="text-xs font-bold uppercase tracking-[0.14em] text-bh-green">Office chairs from</span>
+            <span className="text-3xl font-bold tracking-tight text-bh-green">₹7,900*</span>
+          </div>
+          <p className="mt-2 text-[11px] font-medium text-bh-muted">*Starting price based on listed catalogue. Confirm availability and price.</p>
           <HeroActions />
           <HeroBenefits />
         </div>
