@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee5d6"/><stop offset=".55" stop-color="#c7b69d"/><stop offset="1" stop-color="#786a56"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f3ecdf"/><stop offset="1" stop-color="#b8a488"/></linearGradient>
+ <linearGradient id="seat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343a36"/><stop offset=".55" stop-color="#101613"/><stop offset="1" stop-color="#46514a"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d38f"/><stop offset="1" stop-color="#b78135"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1800" height="900" fill="url(#bg)"/>
+<rect x="0" y="0" width="1800" height="700" fill="url(#wall)"/>
+<rect x="0" y="700" width="1800" height="200" fill="#8b7a62"/>
+<path d="M0 710H1800" stroke="#e8d9bf" stroke-width="9" opacity=".55"/>
+<rect x="1210" y="0" width="590" height="660" fill="#5a4531"/>
+<path d="M1240 0V660M1320 0V660M1400 0V660M1480 0V660M1560 0V660M1640 0V660M1720 0V660" stroke="#a98255" stroke-width="14" opacity=".6"/>
+<rect x="1350" y="95" width="450" height="24" fill="#f0d69b" opacity=".85"/>
+<rect x="1385" y="115" width="415" height="7" fill="#fff0c7" opacity=".8"/>
+<rect x="1450" y="365" width="350" height="18" fill="#3b2c20"/>
+<rect x="1470" y="383" width="22" height="260" fill="#3b2c20"/>
+<rect x="1770" y="383" width="22" height="260" fill="#3b2c20"/>
+<rect x="1490" y="328" width="225" height="37" rx="4" fill="#2e2820"/>
+<rect x="1530" y="292" width="152" height="37" rx="5" fill="#29251f"/>
+<rect x="1525" y="286" width="162" height="8" rx="4" fill="#e4c88f"/>
+<ellipse cx="950" cy="770" rx="360" ry="70" fill="#191d19" opacity=".26" filter="url(#shadow)"/>
+<!-- office chair silhouette -->
+<g transform="translate(770 74)">
+ <path d="M286 94Q310 45 383 47Q465 52 475 119L488 328Q485 373 447 378L311 378Q274 368 272 329Z" fill="url(#seat)" stroke="#0b100d" stroke-width="12"/>
+ <path d="M310 122Q376 98 455 124M300 164Q378 142 466 166M297 208Q382 185 470 210M297 252Q384 229 475 255M301 298Q385 278 480 300" fill="none" stroke="#7c8780" stroke-width="5" opacity=".55"/>
+ <path d="M288 376Q370 350 479 380L520 502Q506 540 467 545L300 545Q260 535 257 500Z" fill="url(#seat)" stroke="#111713" stroke-width="12"/>
+ <path d="M267 410Q200 386 183 431L174 458Q170 479 194 482L272 475M493 416Q553 388 573 429L585 458Q588 478 565 484L510 477" fill="none" stroke="#1a201c" stroke-width="28" stroke-linecap="round"/>
+ <path d="M276 535L290 604M490 540L478 604" stroke="#1a211d" stroke-width="20" stroke-linecap="round"/>
+ <rect x="365" y="540" width="45" height="147" rx="16" fill="#252d28"/>
+ <path d="M388 684L387 706M388 706L225 750M388 706L552 750M388 706L388 796M388 706L295 670M388 706L492 670" stroke="#1b211d" stroke-width="20" stroke-linecap="round"/>
+ <path d="M225 750l-42 15M552 750l42 15M388 796l-2 26M295 670l-32-16M492 670l34-14" stroke="#161b18" stroke-width="18" stroke-linecap="round"/>
+ <g fill="#171d19"><circle cx="177" cy="770" r="24"/><circle cx="599" cy="765" r="24"/><circle cx="386" cy="830" r="24"/><circle cx="250" cy="646" r="23"/><circle cx="531" cy="646" r="23"/></g>
+ <path d="M285 94Q377 14 475 119" fill="none" stroke="#66736a" stroke-width="7" opacity=".65"/>
+</g>
+<!-- plant -->
+<g transform="translate(1050 260)" fill="#334b36">
+ <path d="M70 420Q-10 270 16 75Q76 190 80 418M75 420Q68 235 180 100Q173 273 92 421M73 420Q-30 300 -70 170Q30 220 87 420M80 420Q120 250 250 185Q210 335 100 425" />
+ <path d="M80 425L75 90M80 425L180 120M80 425L-50 190M80 425L245 200" stroke="#657b55" stroke-width="8" fill="none"/>
+ <path d="M18 420H160L145 535H35Z" fill="#9a7750"/>
+</g>
+<!-- campaign accents -->
+<circle cx="655" cy="260" r="270" fill="none" stroke="url(#gold)" stroke-width="9" opacity=".75"/>
+<path d="M50 770H730" stroke="#fff" stroke-width="2" opacity=".2"/>
+<rect x="62" y="70" width="530" height="54" rx="27" fill="#183c2e" opacity=".95"/>
+<text x="92" y="105" fill="#f4d79a" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="5">BEST HOMZ  ·  NEW YEAR 2027</text>
+</svg>
