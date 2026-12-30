@@ -1,9 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --bh-green: #1b3d2f;
-  --bh-green-dark: #152a22;
-  --bh-green-light: #2a5240;
+  --bh-green: #185c35;
+  --bh-gold: #b88a3b;
+  --bh-gold-soft: #ead8ad;
+  --bh-green-dark: #123d27;
+  --bh-green-light: #267447;
   --bh-sage: #e8ede6;
   --bh-sage-muted: #eef2eb;
   --bh-cream: #f7f5f0;
@@ -62,6 +64,8 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-bh-green: var(--bh-green);
+  --color-bh-gold: var(--bh-gold);
+  --color-bh-gold-soft: var(--bh-gold-soft);
   --color-bh-green-dark: var(--bh-green-dark);
   --color-bh-green-light: var(--bh-green-light);
   --color-bh-sage: var(--bh-sage);
