@@ -54,7 +54,7 @@ export function ProductImagesManager({ productId, images = [] }) {
         {sorted.map((img) => (
           <li key={img.id} className="rounded-xl border border-bh-border p-2">
             <div className="relative aspect-square overflow-hidden rounded-lg bg-bh-cream">
-              <Image src={img.image_url} alt={img.alt_text || ""} fill className="object-cover" sizes="160px" />
+              <Image src={img.image_url} alt={img.alt_text || ""} fill className="object-contain p-2" sizes="160px" unoptimized />
             </div>
             <div className="mt-2 flex flex-wrap gap-1">
               {img.is_primary ? (
