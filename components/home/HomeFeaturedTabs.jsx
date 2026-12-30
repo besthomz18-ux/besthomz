@@ -16,7 +16,18 @@ const TAB_TERMS = {
   Mattress: ["mattress"],
 };
 
+const OFFICE_PICK_SLUGS = new Set([
+  "office-chair-bh-oc-001",
+  "office-chair-bh-oc-002",
+  "office-chair-bh-oc-003",
+  "office-chair-bh-oc-004",
+  "office-chair-bh-oc-005",
+  "office-chair-bh-oc-006",
+  "office-chair-bh-oc-007",
+]);
+
 function matchesTab(product, tab) {
+  if (tab === "Office") return OFFICE_PICK_SLUGS.has(product.slug);
   if (tab === "All" || tab === "New Arrivals") return true;
   const searchText = [
     product.categories?.name,
@@ -45,9 +56,9 @@ export function HomeFeaturedTabs({ products }) {
   const filtered = useMemo(() => {
     const source = active === "New Arrivals" ? newArrivalProducts : products || [];
     const list = source.filter((p) => matchesTab(p, active));
-    return list.slice(0, 8);
+    return active === "Office" ? list : list.slice(0, 8);
   }, [products, active, newArrivalProducts]);
-  const displayDesktop = filtered.slice(0, 5);
+  const displayDesktop = active === "Office" ? filtered : filtered.slice(0, 5);
 
   function handleTabChange(tab) {
     setActive(tab);
