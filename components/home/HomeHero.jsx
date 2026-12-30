@@ -42,7 +42,8 @@ function HeroActions({ mobile = false }) {
 
 function HomeHeroMobile() {
   return (
-    <section className="bh-new-year-hero relative min-h-[35rem] overflow-hidden bg-bh-cream sm:min-h-[36rem] md:min-h-[38rem]">
+    <section className="bh-new-year-hero relative min-h-[43rem] overflow-hidden bg-bh-cream sm:min-h-[45rem] md:min-h-[42rem]">
+      <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[62%_center]" sizes="100vw" />
       <Image
         src={HERO_IMAGE}
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
