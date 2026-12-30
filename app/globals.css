@@ -591,3 +591,21 @@
     }
   }
 }
+
+
+@keyframes bh-offer-glow {
+  0%, 100% {
+    transform: translateY(0);
+    box-shadow: 0 10px 28px rgba(27, 61, 47, 0.10);
+  }
+  50% {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 34px rgba(184, 138, 59, 0.22);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bh-new-year-offer {
+    animation: none !important;
+  }
+}
