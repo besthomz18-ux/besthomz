@@ -5,6 +5,7 @@ import { fetchActiveProducts } from "@/lib/catalog/products";
 import { loadProductsImport } from "@/lib/catalog/load-import";
 import { fetchActiveRooms } from "@/lib/catalog/rooms";
 import { HomeHero } from "@/components/home/HomeHero";
+import { HomeOfficeChairs } from "@/components/home/HomeOfficeChairs";
 import { HomeTrustVision } from "@/components/home/HomeTrustVision";
 import { HomeRoomGrid } from "@/components/home/HomeRoomGrid";
 import { HomeFeaturedTabs } from "@/components/home/HomeFeaturedTabs";
@@ -28,6 +29,10 @@ export async function HomeView() {
 
   const stripCategories = categories.slice(0, 8);
   const quickCategories = categories.slice(0, 4);
+  const officeChairs = featured
+    .filter((product) => product.categories?.slug === "office-chairs" || product.category_name === "Office Chair")
+    .sort((a, b) => Number(a.price || 0) - Number(b.price || 0))
+    .slice(0, 4);
 
   return (
     <div className="bg-bh-warm-white">
