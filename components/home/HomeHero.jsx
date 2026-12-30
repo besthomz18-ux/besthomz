@@ -7,7 +7,7 @@ import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
-const HERO_IMAGE = "/Products/OFFICE%20CHAIR/OC-1021-7900/01_front.webp";
+const HERO_IMAGE = "/images/new-year-office-hero.svg";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
@@ -67,7 +67,7 @@ function HomeHeroMobile() {
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
         fill
         priority
-        className="bh-chair-float object-contain object-center px-4 py-5"
+        className="bh-chair-float object-cover object-[62%_center] px-0 py-0"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
@@ -105,14 +105,14 @@ function HomeHeroMobile() {
 
 function HomeHeroDesktop() {
   return (
-    <section className="bh-new-year-hero relative min-h-[27rem] overflow-hidden bg-bh-cream">
+    <section className="bh-new-year-hero relative min-h-[30rem] overflow-hidden bg-bh-cream">
       <div className="absolute inset-y-0 right-0 w-full bg-gradient-to-br from-[#f5f0e7] via-[#eee7da] to-[#d9d0c1] lg:w-[58%]">
         <Image
           src={HERO_IMAGE}
           alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
           fill
           priority
-          className="bh-chair-float object-contain object-center px-4 py-5 lg:px-8 lg:py-8"
+          className="bh-chair-float object-cover object-[58%_center] px-0 py-0"
           sizes="(max-width: 1024px) 100vw, 58vw"
         />
       </div>
@@ -130,7 +130,7 @@ function HomeHeroDesktop() {
         <span className="mt-1 text-[9px] font-bold uppercase leading-tight tracking-wider">Warranty</span>
         <span className="mt-1 text-[8px] leading-tight text-[#f1d99d]">With service support</span>
       </div>
-      <PageContainer className="relative flex min-h-[27rem] flex-col justify-center py-8 lg:py-10">
+      <PageContainer className="relative flex min-h-[30rem] flex-col justify-center py-8 lg:py-10">
         <div className="max-w-xl">
           <p className="bh-type-eyebrow font-semibold tracking-[0.2em] text-bh-green">NEW YEAR COLLECTION · BEST HOMZ</p>
           <h1 className="bh-type-hero mt-3">
