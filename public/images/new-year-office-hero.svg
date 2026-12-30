@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780">
+<defs>
+ <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#fffaf0"/><stop offset=".58" stop-color="#eee5d6"/><stop offset="1" stop-color="#d8c8ad"/></linearGradient>
+ <linearGradient id="wood"><stop stop-color="#593a26"/><stop offset=".5" stop-color="#a4774d"/><stop offset="1" stop-color="#503522"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#a87521"/><stop offset=".5" stop-color="#f8df91"/><stop offset="1" stop-color="#b17d29"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d9e9c9" stop-opacity=".8"/><stop offset="1" stop-color="#d9e9c9" stop-opacity="0"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1400" height="780" fill="url(#wall)"/>
+<path d="M0 620H1400V780H0Z" fill="#e6ddce"/>
+<path d="M0 622H1400" stroke="#cbbda8" stroke-width="4"/>
+<!-- sunlit wall -->
+<path d="M0 0H720L530 620H0Z" fill="#fffdf8" opacity=".42"/>
+<!-- wood slat feature wall -->
+<rect x="850" width="550" height="620" fill="url(#wood)"/>
+<g opacity=".48" stroke="#d0a77a" stroke-width="5"><path d="M880 0V620M915 0V620M950 0V620M985 0V620M1020 0V620M1055 0V620M1090 0V620M1125 0V620M1160 0V620M1195 0V620M1230 0V620M1265 0V620M1300 0V620M1335 0V620M1370 0V620"/></g>
+<!-- desk -->
+<rect x="1010" y="340" width="390" height="32" rx="5" fill="#9b7048"/>
+<rect x="1040" y="372" width="42" height="250" fill="#714a2c"/>
+<rect x="1360" y="372" width="40" height="250" fill="#714a2c"/>
+<rect x="1088" y="372" width="272" height="250" fill="#8b613d"/>
+<path d="M1090 495H1358M1090 575H1358" stroke="#c29362" stroke-width="4" opacity=".6"/>
+<!-- laptop and cup -->
+<path d="M1110 325L1142 224H1268L1296 325Z" fill="#252a2a"/>
+<path d="M1122 315L1148 235H1258L1282 315Z" fill="#9aa5a2"/>
+<path d="M1096 328H1304L1294 339H1105Z" fill="#c7c6bd"/>
+<rect x="1320" y="298" width="36" height="29" rx="5" fill="#f7efe0"/><path d="M1356 305Q1375 305 1368 322H1356" fill="none" stroke="#f7efe0" stroke-width="6"/>
+<!-- pendant lamp -->
+<path d="M1190 0V115" stroke="#3b352b" stroke-width="5"/>
+<path d="M1150 116Q1190 165 1230 116L1215 98H1165Z" fill="url(#gold)"/>
+<ellipse cx="1190" cy="120" rx="42" ry="8" fill="#f7d98a" opacity=".55" filter="url(#glow)"/>
+<!-- plant -->
+<g transform="translate(180 370)">
+ <path d="M-42 210Q-70 105 -110 65Q-45 80 -22 166Q-30 50 -12 0Q20 65 5 166Q45 60 90 55Q55 118 15 205" fill="none" stroke="#397344" stroke-width="17" stroke-linecap="round"/>
+ <path d="M-48 188Q-88 105 -130 122M5 188Q60 105 105 125M-18 165Q-12 75 10 40" fill="none" stroke="#6f9858" stroke-width="12" stroke-linecap="round"/>
+ <path d="M-65 205H65L52 310H-50Z" fill="#c9a66b"/><ellipse cy="205" rx="65" ry="13" fill="#e8d5ad"/>
+</g>
+<!-- rug -->
+<ellipse cx="740" cy="682" rx="530" ry="74" fill="#f8f2e7" stroke="#d4c7b3" stroke-width="5"/>
+<!-- halo behind chair -->
+<ellipse cx="720" cy="360" rx="290" ry="320" fill="url(#halo)"/>
+<!-- chair shadow -->
+<ellipse cx="725" cy="658" rx="185" ry="34" fill="#554a3c" opacity=".25" filter="url(#shadow)"/>
+<!-- chair base -->
+<g fill="#242729" stroke="#111516" stroke-width="8" stroke-linejoin="round">
+ <path d="M720 560V675M720 625L585 690M720 625L850 690M720 625L590 620M720 625L850 620" fill="none" stroke-width="15"/>
+ <circle cx="585" cy="690" r="18"/><circle cx="850" cy="690" r="18"/><circle cx="590" cy="620" r="18"/><circle cx="850" cy="620" r="18"/>
+ <rect x="690" y="470" width="60" height="100" rx="18"/>
+ <path d="M585 205Q585 160 635 150H805Q855 160 855 205V445Q855 485 815 495H625Q585 485 585 445Z" fill="#222729"/>
+ <path d="M610 205Q610 180 642 178H798Q830 180 830 205V400H610Z" fill="#3b4141" stroke="#0d1213" stroke-width="6"/>
+ <path d="M620 195H820M620 220H820M620 245H820M620 270H820M620 295H820M620 320H820M620 345H820M620 370H820" stroke="#727b78" stroke-width="3" opacity=".4"/>
+ <path d="M570 405Q545 405 540 435V520Q540 552 570 555H600V520H585V445H610V420Z" fill="#252a2c"/>
+ <path d="M870 405Q895 405 900 435V520Q900 552 870 555H840V520H855V445H830V420Z" fill="#252a2c"/>
+ <path d="M595 450Q720 425 845 450L830 530Q720 565 610 530Z" fill="#202526"/>
+ <path d="M610 450Q720 430 830 450" fill="none" stroke="#606765" stroke-width="7"/>
+ <rect x="650" y="392" width="200" height="35" rx="16" fill="#1a2021"/>
+</g>
+<!-- golden ring animation -->
+<ellipse cx="720" cy="635" rx="250" ry="40" fill="none" stroke="#d6a33f" stroke-width="6" opacity=".85">
+ <animate attributeName="rx" values="190;260;190" dur="3.2s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values=".25;1;.25" dur="3.2s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="720" cy="635" rx="280" ry="52" fill="none" stroke="#f2d88d" stroke-width="3" opacity=".8">
+ <animate attributeName="rx" values="260;300;260" dur="3.2s" repeatCount="indefinite"/>
+</ellipse>
+<path d="M490 420C380 310 500 150 680 120C860 90 1010 210 965 360" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" opacity=".9" stroke-dasharray="24 18">
+ <animate attributeName="stroke-dashoffset" values="0;-168" dur="5s" repeatCount="indefinite"/>
+</path>
+<g fill="#e2b44e"><path d="M430 190l8 22 22 8-22 8-8 22-8-22-22-8 22-8z"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></path><path d="M970 500l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></path></g>
+</svg>
