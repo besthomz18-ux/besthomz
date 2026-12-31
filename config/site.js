@@ -1,6 +1,6 @@
 export const site = {
   name: "BEST HOMZ",
-  logo: "/logo.png?v=20261203",
+  logo: "/logo.png?v=20261231",
   tagline: "Live Better. Every day.",
   description:
     "Premium furniture for modern homes. Custom designs, expert guidance, and quote-first shopping.",
