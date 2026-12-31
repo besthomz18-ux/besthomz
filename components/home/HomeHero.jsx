@@ -87,11 +87,12 @@ function HomeHeroDesktop() {
         <span className="font-serif text-lg font-bold leading-tight">Offer</span>
         <span className="mt-1 h-px w-12 bg-[#d7b45e]" />
       </div>
-      <div className="pointer-events-none absolute bottom-[12%] right-[5%] z-20 hidden w-28 rotate-[7deg] flex-col items-center rounded-2xl border border-[#e7d39b] bg-[#174b30] px-3 py-3 text-center text-white shadow-[0_14px_30px_rgba(27,61,47,.24)] lg:flex">
+      <div className="pointer-events-none absolute bottom-[8%] right-[4%] z-20 hidden aspect-square h-32 w-32 flex-none flex-col items-center justify-center rounded-[1.35rem] border-2 border-[#e7c66f] bg-[#174b30] px-3 py-3 text-center text-white shadow-[0_14px_30px_rgba(27,61,47,.24)] lg:flex">
         <ShieldCheck className="mb-1 h-6 w-6 text-[#f0d28d]" />
         <span className="text-xl font-extrabold leading-none">2 YEAR</span>
-        <span className="mt-1 text-[9px] font-bold uppercase leading-tight tracking-wider">Warranty</span>
-        <span className="mt-1 text-[8px] leading-tight text-[#f1d99d]">With service support</span>
+        <span className="mt-1 text-[10px] font-bold uppercase leading-tight tracking-[0.14em]">Warranty</span>
+        <span className="mt-2 h-px w-12 bg-[#d7b45e]" />
+        <span className="mt-1 text-[9px] font-semibold leading-tight text-[#f1d99d]">Service Support</span>
       </div>
       <PageContainer className="relative z-10 flex min-h-[34rem] flex-col justify-center py-10 lg:min-h-[36rem] lg:py-12">
         <div className="max-w-xl">
@@ -104,12 +105,12 @@ function HomeHeroDesktop() {
           <p className="mt-4 max-w-md bh-type-body text-bh-muted lg:text-[length:var(--bh-text-body)]">
             Upgrade your workspace with ergonomic comfort, modern design and lasting quality.
           </p>
-          <div className="bh-offer-card mt-4 inline-flex flex-col gap-1 rounded-2xl border border-bh-gold/50 bg-white/95 px-5 py-3 shadow-[0_10px_30px_rgba(27,61,47,0.12)] backdrop-blur-sm motion-reduce:animate-none">
+          <div className="bh-offer-card mt-4 inline-flex w-full max-w-[26rem] flex-col gap-2 rounded-2xl border border-bh-gold/60 bg-white/95 px-5 py-4 shadow-[0_12px_32px_rgba(27,61,47,0.14)] backdrop-blur-sm motion-reduce:animate-none">
             <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.15em] text-bh-green">
               <span className="rounded-full bg-bh-green px-2.5 py-1 text-[9px] text-white">New Year Offer</span>
               Limited-time office chair deal
             </span>
-            <span className="flex items-baseline gap-3">
+            <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="text-base font-semibold text-bh-muted line-through">₹9,000</span>
               <span className="text-4xl font-extrabold tracking-tight text-bh-green">₹7,900</span>
               <span className="text-xs font-bold text-bh-green">Save ₹1,100</span>
