@@ -20,9 +20,24 @@
     "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz_Office_Chair_Transparent_Thumbnails_v2(1)/BH-OC-001/thumbnail-transparent.webp",
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/01_Black_Padded_Executive/01_Front_View.webp",
         "is_primary": true,
         "sort_order": 1
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/01_Black_Padded_Executive/02_Side_View.webp",
+        "is_primary": false,
+        "sort_order": 2
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/01_Black_Padded_Executive/03_Three_Quarter_View.webp",
+        "is_primary": false,
+        "sort_order": 3
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/01_Black_Padded_Executive/04_Lifestyle.webp",
+        "is_primary": false,
+        "sort_order": 4
       }
     ],
     "specifications": [
@@ -77,9 +92,24 @@
     "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz_Office_Chair_Transparent_Thumbnails_v2(1)/BH-OC-002/thumbnail-transparent.webp",
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/02_Black_Button_Tufted/01_Front_View.webp",
         "is_primary": true,
         "sort_order": 1
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/02_Black_Button_Tufted/02_Side_View.webp",
+        "is_primary": false,
+        "sort_order": 2
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/02_Black_Button_Tufted/03_Three_Quarter_View.webp",
+        "is_primary": false,
+        "sort_order": 3
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/02_Black_Button_Tufted/04_Lifestyle.webp",
+        "is_primary": false,
+        "sort_order": 4
       }
     ],
     "specifications": [
@@ -134,9 +164,24 @@
     "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz_Office_Chair_Transparent_Thumbnails_v2(1)/BH-OC-003/thumbnail-transparent.webp",
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/03_Wine_Red_Executive/01_Front_View.webp",
         "is_primary": true,
         "sort_order": 1
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/03_Wine_Red_Executive/02_Side_View.webp",
+        "is_primary": false,
+        "sort_order": 2
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/03_Wine_Red_Executive/03_Three_Quarter_View.webp",
+        "is_primary": false,
+        "sort_order": 3
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/03_Wine_Red_Executive/04_Lifestyle.webp",
+        "is_primary": false,
+        "sort_order": 4
       }
     ],
     "specifications": [
@@ -191,9 +236,24 @@
     "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz_Office_Chair_Transparent_Thumbnails_v2(1)/BH-OC-004/thumbnail-transparent.webp",
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/04_Cognac_Brown_Executive/01_Front_View.webp",
         "is_primary": true,
         "sort_order": 1
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/04_Cognac_Brown_Executive/02_Side_View.webp",
+        "is_primary": false,
+        "sort_order": 2
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/04_Cognac_Brown_Executive/03_Three_Quarter_View.webp",
+        "is_primary": false,
+        "sort_order": 3
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/04_Cognac_Brown_Executive/04_Lifestyle.webp",
+        "is_primary": false,
+        "sort_order": 4
       }
     ],
     "specifications": [
@@ -248,9 +308,24 @@
     "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz_Office_Chair_Transparent_Thumbnails_v2(1)/BH-OC-005/thumbnail-transparent.webp",
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/05_Black_Contrast_Stitched/01_Front_View.webp",
         "is_primary": true,
         "sort_order": 1
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/05_Black_Contrast_Stitched/02_Side_View.webp",
+        "is_primary": false,
+        "sort_order": 2
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/05_Black_Contrast_Stitched/03_Three_Quarter_View.webp",
+        "is_primary": false,
+        "sort_order": 3
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/05_Black_Contrast_Stitched/04_Lifestyle.webp",
+        "is_primary": false,
+        "sort_order": 4
       }
     ],
     "specifications": [
@@ -305,9 +380,24 @@
     "material_summary": "Upholstered office chair",
     "images": [
       {
-        "image_url": "/BestHomz_Office_Chair_Transparent_Thumbnails_v2(1)/BH-OC-006/thumbnail-transparent.webp",
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/06_Burgundy_Button_Tufted/01_Front_View.webp",
         "is_primary": true,
         "sort_order": 1
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/06_Burgundy_Button_Tufted/02_Side_View.webp",
+        "is_primary": false,
+        "sort_order": 2
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/06_Burgundy_Button_Tufted/03_Three_Quarter_View.webp",
+        "is_primary": false,
+        "sort_order": 3
+      },
+      {
+        "image_url": "/Chair_Product_Images (2)/Chair_Product_Images/Chair_Product_Images/06_Burgundy_Button_Tufted/04_Lifestyle.webp",
+        "is_primary": false,
+        "sort_order": 4
       }
     ],
     "specifications": [
