@@ -81,7 +81,7 @@ function HomeHeroDesktop() {
     <section className="bh-new-year-hero relative min-h-[34rem] overflow-hidden bg-bh-cream lg:min-h-[36rem]">
       <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[center_56%]" sizes="100vw" />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#fbf8f1]/35 via-transparent to-[#4b3825]/[0.04]" aria-hidden />
-      <div className="pointer-events-none absolute left-[48%] top-[12%] z-20 hidden h-28 w-28 -translate-x-1/2 rotate-[-8deg] flex-col items-center justify-center rounded-full border-[3px] border-double border-[#d7b45e] bg-[#174b30] text-center text-white shadow-[0_12px_28px_rgba(27,61,47,.25)] lg:flex">
+      <div className="pointer-events-none absolute left-[48%] top-[12%] z-20 hidden aspect-square h-28 w-28 min-h-28 min-w-28 flex-none box-border -translate-x-1/2 rotate-[-8deg] flex-col items-center justify-center overflow-hidden rounded-full border-[3px] border-double border-[#d7b45e] bg-[#174b30] text-center text-white shadow-[0_12px_28px_rgba(27,61,47,.25)] lg:flex">
         <span className="text-[9px] font-bold uppercase tracking-[.16em] text-[#f1d99d]">New Year</span>
         <span className="font-serif text-lg font-bold leading-tight">Special</span>
         <span className="font-serif text-lg font-bold leading-tight">Offer</span>
