@@ -43,7 +43,7 @@ function HeroActions({ mobile = false }) {
 function HomeHeroMobile() {
   return (
     <section className="bh-new-year-hero relative min-h-[43rem] overflow-hidden bg-bh-cream sm:min-h-[45rem] md:min-h-[42rem]">
-      <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[62%_center]" sizes="100vw" />
+      <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[58%_center]" sizes="100vw" />
       <Image
         src={HERO_IMAGE}
         alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
@@ -87,7 +87,8 @@ function HomeHeroMobile() {
 function HomeHeroDesktop() {
   return (
     <section className="bh-new-year-hero relative min-h-[34rem] overflow-hidden bg-bh-cream lg:min-h-[36rem]">
-      <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-center" sizes="100vw" />
+      <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[center_56%]" sizes="100vw" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#fbf8f1]/35 via-transparent to-[#4b3825]/[0.04]" aria-hidden />
       <div className="absolute inset-y-0 right-0 w-full bg-transparent lg:w-[58%]">
         <Image
           src={HERO_IMAGE}
