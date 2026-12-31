@@ -109,7 +109,7 @@ export function HomeHero() {
             width={900}
             height={900}
             priority
-            className="relative z-10 max-h-[19rem] w-full object-contain drop-shadow-[0_28px_28px_rgba(35,30,22,0.22)] sm:max-h-[23rem] md:max-h-[31rem] lg:max-h-[34rem]"
+            className="relative z-10 max-h-[19rem] w-full object-contain mix-blend-multiply drop-shadow-[0_28px_28px_rgba(35,30,22,0.22)] sm:max-h-[23rem] md:max-h-[31rem] lg:max-h-[34rem]"
             sizes="(max-width: 767px) 92vw, 48vw"
           />
           <div className="absolute right-[1%] top-[8%] z-20 flex h-24 w-24 rotate-[-8deg] flex-col items-center justify-center rounded-full border-[3px] border-[#d6b64f] bg-[#075b35] px-2 text-center text-white shadow-lg sm:right-[3%] sm:h-32 sm:w-32">
