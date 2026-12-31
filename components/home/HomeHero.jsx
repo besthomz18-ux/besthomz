@@ -22,7 +22,7 @@ export function HomeHero() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 h-[32%] border-t border-[#bca17d]/30 bg-[linear-gradient(180deg,#dfc9ac_0%,#c9ae8b_100%)]"
+        className="absolute inset-x-0 bottom-0 h-[34%] border-t border-[#bca17d]/30 bg-[linear-gradient(180deg,#dfc9ac_0%,#c9ae8b_100%)]"
       />
       <div
         aria-hidden="true"
