@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
 const HERO_IMAGE = "/Products/OFFICE%20CHAIR/OC-1021-7900/01_front.webp";
-const HERO_BACKGROUND = "/images/besthomz-newyear-office-bg.webp";
+const HERO_BACKGROUND = "/Modern%20Office%20Chair%20Sale%20Setting.webp";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
@@ -44,14 +44,6 @@ function HomeHeroMobile() {
   return (
     <section className="bh-new-year-hero relative min-h-[43rem] overflow-hidden bg-bh-cream sm:min-h-[45rem] md:min-h-[42rem]">
       <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[58%_center]" sizes="100vw" />
-      <Image
-        src={HERO_IMAGE}
-        alt="Premium ergonomic office chair in a modern workspace for the Best Homz New Year promotion"
-        fill
-        priority
-        className="bh-chair-float object-contain object-[center_28%] px-5 pb-[17rem] pt-12 mix-blend-multiply sm:px-8 sm:pb-[18rem] md:pb-[16rem]"
-        sizes="100vw"
-      />
       <div className="absolute inset-0 bg-gradient-to-t from-bh-warm-white via-bh-warm-white/75 to-transparent" aria-hidden />
       <PageContainer className="relative z-10 flex min-h-[43rem] flex-col justify-end pb-5 pt-16 sm:min-h-[45rem] md:min-h-[42rem]">
         <div className="w-full max-w-md">
@@ -89,18 +81,6 @@ function HomeHeroDesktop() {
     <section className="bh-new-year-hero relative min-h-[34rem] overflow-hidden bg-bh-cream lg:min-h-[36rem]">
       <Image src={HERO_BACKGROUND} alt="" fill priority className="object-cover object-[center_56%]" sizes="100vw" />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#fbf8f1]/35 via-transparent to-[#4b3825]/[0.04]" aria-hidden />
-      <div className="absolute inset-y-0 right-0 w-full bg-transparent lg:w-[58%]">
-        <Image
-          src={HERO_IMAGE}
-          alt="HTC OC-1021 ergonomic office chair featured in the Best Homz New Year collection"
-          fill
-          priority
-          className="bh-chair-float object-contain object-bottom px-10 pb-8 pt-8 mix-blend-multiply xl:px-16"
-          sizes="(max-width: 1024px) 100vw, 58vw"
-        />
-      </div>
-      <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[62%] bg-gradient-to-r from-bh-warm-white via-bh-warm-white/95 to-bh-warm-white/0 lg:block" aria-hidden />
-      <div className="pointer-events-none absolute inset-y-0 right-[48%] hidden w-[12%] bg-gradient-to-r from-bh-warm-white/95 to-transparent lg:block" aria-hidden />
       <div className="pointer-events-none absolute left-[48%] top-[12%] z-20 hidden h-28 w-28 -translate-x-1/2 rotate-[-8deg] flex-col items-center justify-center rounded-full border-[3px] border-double border-[#d7b45e] bg-[#174b30] text-center text-white shadow-[0_12px_28px_rgba(27,61,47,.25)] lg:flex">
         <span className="text-[9px] font-bold uppercase tracking-[.16em] text-[#f1d99d]">New Year</span>
         <span className="font-serif text-lg font-bold leading-tight">Special</span>
