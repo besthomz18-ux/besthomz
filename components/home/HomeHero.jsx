@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { useQuote } from "@/components/providers/QuoteProvider";
 
 const HERO_IMAGE = "/Products/OFFICE%20CHAIR/OC-1021-7900/01_front.webp";
-const HERO_BACKGROUND = "/images/besthomz-newyear-office-bg.webp";
+const HERO_BACKGROUND = "/Modern%20Office%20Chair%20Sale%20Setting.png";
 
 function HeroActions({ mobile = false }) {
   const { openQuote } = useQuote();
