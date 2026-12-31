@@ -91,7 +91,11 @@ export function ProductCard({
           alt={name}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
-          className={imageFit === "cover" ? "object-cover" : "object-contain"}
+          className={
+            imageFit === "cover"
+              ? "object-cover"
+              : "object-contain p-2 sm:p-3"
+          }
         />
         {badge && !isHome && (
           <Badge tone={badgeTone[badge] ?? "default"} className="absolute left-3 top-3">
